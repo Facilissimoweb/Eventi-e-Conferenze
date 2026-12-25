@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RASTER/27 — 15–17 September 2027, Rotterdam</title>
+<title>RASTER/27 — 15–17 settembre 2027, Rotterdam</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -2267,15 +2267,15 @@ dialog.raster-dialog::backdrop {
 </style>
 </head>
 <body data-surface="sodium">
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">Vai al contenuto</a>
 
 <header class="site-header" role="banner" data-surface="sodium" id="site-header">
   <div class="grid header-grid">
-    <a class="logo-link" href="#/" aria-label="RASTER/27, front page" id="header-logo-link"></a>
-    <nav class="main-nav" aria-label="Main" id="header-nav"></nav>
+    <a class="logo-link" href="#/" aria-label="RASTER/27, pagina iniziale" id="header-logo-link"></a>
+    <nav class="main-nav" aria-label="Principale" id="header-nav"></nav>
     <div class="header-actions-desktop">
-      <button type="button" class="btn-text t-micro u-anim" id="motion-toggle-desktop" aria-pressed="true">(Motion: on)</button>
-      <a class="btn-primary btn-sm t-small" href="#/tickets"><span>Get a pass</span></a>
+      <button type="button" class="btn-text t-micro u-anim" id="motion-toggle-desktop" aria-pressed="true">(Movimento: sì)</button>
+      <a class="btn-primary btn-sm t-small" href="#/tickets"><span>Acquista un pass</span></a>
     </div>
     <div class="menu-btn-wrap">
       <button type="button" class="menu-btn t-micro" id="menu-open-btn" aria-expanded="false" aria-controls="menu">(Menu)</button>
@@ -2283,18 +2283,18 @@ dialog.raster-dialog::backdrop {
   </div>
 </header>
 
-<div class="menu-overlay" id="menu" role="dialog" aria-modal="true" aria-label="Navigation menu" data-surface="sodium">
+<div class="menu-overlay" id="menu" role="dialog" aria-modal="true" aria-label="Menu di navigazione" data-surface="sodium">
   <div class="menu-overlay-top grid">
     <span class="col-1-3 t-micro">(Menu)</span>
     <div class="menu-btn-wrap">
-      <button type="button" class="menu-btn t-micro" id="menu-close-btn">(Close)</button>
+      <button type="button" class="menu-btn t-micro" id="menu-close-btn">(Chiudi)</button>
     </div>
   </div>
   <div class="grid">
-    <nav class="menu-overlay-links col-full" aria-label="Mobile navigation" id="menu-nav"></nav>
+    <nav class="menu-overlay-links col-full" aria-label="Navigazione mobile" id="menu-nav"></nav>
     <div class="menu-overlay-footer col-full">
-      <button type="button" class="btn-text t-small u-anim" id="motion-toggle-mobile" aria-pressed="true">(Motion: on)</button>
-      <a class="btn-primary t-small" href="#/tickets" id="menu-tickets-btn"><span>Get a pass</span></a>
+      <button type="button" class="btn-text t-small u-anim" id="motion-toggle-mobile" aria-pressed="true">(Movimento: sì)</button>
+      <a class="btn-primary t-small" href="#/tickets" id="menu-tickets-btn"><span>Acquista un pass</span></a>
     </div>
   </div>
 </div>
@@ -2303,7 +2303,7 @@ dialog.raster-dialog::backdrop {
 
 <footer class="site-footer" role="contentinfo" data-surface="ink" id="site-footer"></footer>
 
-<button type="button" class="top-btn t-micro u-anim" id="top-btn" data-surface="sodium">(Top)</button>
+<button type="button" class="top-btn t-micro u-anim" id="top-btn" data-surface="sodium">(Su)</button>
 
 <div id="tip" role="tooltip" class="t-micro"></div>
 <canvas id="trail-canvas" aria-hidden="true"></canvas>
@@ -2342,11 +2342,11 @@ const DATA = {
     sessions: 18
   },
   nav: [
-    { label: "Schedule", href: "#/schedule" },
-    { label: "Speakers", href: "#/speakers" },
-    { label: "Talks", href: "#/talks" },
-    { label: "Venue", href: "#/venue" },
-    { label: "Passes", href: "#/tickets" },
+    { label: "Programma", href: "#/schedule" },
+    { label: "Relatori", href: "#/speakers" },
+    { label: "Talk", href: "#/talks" },
+    { label: "Sede", href: "#/venue" },
+    { label: "Pass", href: "#/tickets" },
     { label: "Badge", href: "#/badge" }
   ],
   glyphs: {
@@ -2368,6 +2368,7 @@ const DATA = {
     "A": ["..###..",".#...#.","#.....#","#.....#","#.....#","#######","#.....#","#.....#","#.....#"],
     "D": ["#####..","#....#.","#.....#","#.....#","#.....#","#.....#","#.....#","#....#.","#####.."],
     "E": ["#######","#......","#......","#......","######.","#......","#......","#......","#######"],
+    "G": [".#####.","#.....#","#......","#......","#..####","#.....#","#.....#","#.....#",".#####."],
     "R": ["######.","#.....#","#.....#","#.....#","######.","#...#..","#....#.","#.....#","#.....#"],
     "S": [".#####.","#.....#","#......","#......",".#####.","......#","......#","#.....#",".#####."],
     "T": ["#######","...#...","...#...","...#...","...#...","...#...","...#...","...#...","...#..."],
@@ -2392,6 +2393,7 @@ const DATA = {
     "A": ["..###..",".#####.","##...##","##...##","#######","#######","##...##","##...##","##...##"],
     "D": ["#####..","######.","##...##","##...##","##...##","##...##","##...##","######.","#####.."],
     "E": ["#######","#######","##.....","######.","######.","##.....","##.....","#######","#######"],
+    "G": [".#####.","#######","##.....","##.....","##.####","##..###","##...##","#######",".#####."],
     "R": ["######.","#######","##...##","##...##","#######","##.##..","##..##.","##...##","##...##"],
     "S": [".#####.","#######","##.....",".#####.","..#####",".....##","##...##","#######",".#####."],
     "T": ["#######","#######","..###..","..###..","..###..","..###..","..###..","..###..","..###.."],
@@ -2405,8 +2407,8 @@ const DATA = {
       fg: "#2370E8",
       chipBg: "#D873B3",
       chipFg: "#0A0A0A",
-      motif: "open ring",
-      desc: "Graphics, displays, dithering and the maths of light.",
+      motif: "anello aperto",
+      desc: "Grafica, display, dithering e la matematica della luce.",
       bitmap: [
         "000000000",
         "000000000",
@@ -2429,13 +2431,13 @@ const DATA = {
     },
     {
       id: "interface",
-      label: "Interface",
+      label: "Interfaccia",
       bg: "#2370E8",
       fg: "#2BA676",
       chipBg: "#2BA676",
       chipFg: "#0A0A0A",
-      motif: "smiley",
-      desc: "Type, accessibility, design systems and the edges of the screen.",
+      motif: "faccina",
+      desc: "Tipografia, accessibilità, design system e i bordi dello schermo.",
       bitmap: [
         "000000000",
         "001111100",
@@ -2458,13 +2460,13 @@ const DATA = {
     },
     {
       id: "craft",
-      label: "Craft",
+      label: "Artigianato",
       bg: "#A98BF7",
       fg: "#2370E8",
       chipBg: "#A98BF7",
       chipFg: "#0A0A0A",
-      motif: "heart",
-      desc: "Generative art, teaching, archives and care.",
+      motif: "cuore",
+      desc: "Arte generativa, didattica, archivi e cura.",
       bitmap: [
         "110000011",
         "001000100",
@@ -2487,13 +2489,13 @@ const DATA = {
     },
     {
       id: "systems",
-      label: "Systems",
+      label: "Sistemi",
       bg: "#2BA676",
       fg: "#2370E8",
       chipBg: "#2370E8",
       chipFg: "#FFFFFF",
-      motif: "hourglass",
-      desc: "Performance, codecs, small models and frame budgets.",
+      motif: "clessidra",
+      desc: "Prestazioni, codec, piccoli modelli e budget per fotogramma.",
       bitmap: [
         "111111111",
         "012222210",
@@ -2516,27 +2518,27 @@ const DATA = {
     }
   ],
   rooms: [
-    { id: "hall-a", name: "Hall A", nickname: "Big Grid", seats: "520", level: 0, features: ["step-free", "hearing loop", "live captions on every session", "recorded"] },
-    { id: "studio-b", name: "Studio B", nickname: "Small Grid", seats: "120", level: 0, features: ["tables and power at every seat", "step-free"] },
-    { id: "foyer", name: "Foyer", nickname: "—", seats: "—", level: 0, features: ["registration", "coffee", "lunch", "cloakroom next door"] },
-    { id: "rooftop", name: "Rooftop", nickname: "Night Grid", seats: "300 standing", level: 3, features: ["lift access", "Wednesday social"] },
-    { id: "quiet", name: "Quiet Room", nickname: "—", seats: "12", level: 1, features: ["no talking", "dimmable light", "lift access"] },
-    { id: "cloak", name: "Cloakroom", nickname: "—", seats: "—", level: 0, features: ["free", "staffed 08.30–21.30"] }
+    { id: "hall-a", name: "Hall A", nickname: "Big Grid", seats: "520", level: 0, features: ["senza barriere", "impianto a induzione magnetica", "sottotitoli dal vivo in ogni sessione", "registrata"] },
+    { id: "studio-b", name: "Studio B", nickname: "Small Grid", seats: "120", level: 0, features: ["tavoli e presa di corrente a ogni posto", "senza barriere"] },
+    { id: "foyer", name: "Foyer", nickname: "—", seats: "—", level: 0, features: ["registrazione", "caffè", "pranzo", "guardaroba accanto"] },
+    { id: "rooftop", name: "Terrazza", nickname: "Night Grid", seats: "300 in piedi", level: 3, features: ["accesso con ascensore", "aperitivo del mercoledì"] },
+    { id: "quiet", name: "Sala silenziosa", nickname: "—", seats: "12", level: 1, features: ["silenzio", "luce regolabile", "accesso con ascensore"] },
+    { id: "cloak", name: "Guardaroba", nickname: "—", seats: "—", level: 0, features: ["gratuito", "presidiato 08.30–21.30"] }
   ],
   days: [
-    { id: "d1", date: "2027-09-15", label: "Wednesday 15", shortLabel: "Wed 15", fullLabel: "Wednesday 15 September 2027", num: "15", theme: "Resolution", doors: "09.00" },
-    { id: "d2", date: "2027-09-16", label: "Thursday 16", shortLabel: "Thu 16", fullLabel: "Thursday 16 September 2027", num: "16", theme: "Palette", doors: "09.30" },
-    { id: "d3", date: "2027-09-17", label: "Friday 17", shortLabel: "Fri 17", fullLabel: "Friday 17 September 2027", num: "17", theme: "Motion", doors: "09.30" }
+    { id: "d1", date: "2027-09-15", label: "Mercoledì 15", shortLabel: "Mer 15", fullLabel: "Mercoledì 15 settembre 2027", num: "15", theme: "Risoluzione", doors: "09.00" },
+    { id: "d2", date: "2027-09-16", label: "Giovedì 16", shortLabel: "Gio 16", fullLabel: "Giovedì 16 settembre 2027", num: "16", theme: "Palette", doors: "09.30" },
+    { id: "d3", date: "2027-09-17", label: "Venerdì 17", shortLabel: "Ven 17", fullLabel: "Venerdì 17 settembre 2027", num: "17", theme: "Movimento", doors: "09.30" }
   ],
   speakers: [
     {
       id: "mara-velde",
       name: "Mara Velde",
-      role: "Rendering lead",
+      role: "Responsabile rendering",
       org: "Lowtide Games",
       city: "Utrecht",
       track: "render",
-      bio: "Mara writes renderers for games that have to run on a ten-year-old laptop and still look deliberate. Before Lowtide she spent six years fixing graphics-driver bugs nobody else wanted. She keeps a notebook of every palette she has shipped, 41 so far, and will tell you why most of them contain exactly one green.",
+      bio: "Mara scrive motori di rendering per videogiochi che devono girare su un portatile di dieci anni fa e mantenere comunque un aspetto curato. Prima di Lowtide ha passato sei anni a correggere bug nei driver grafici che nessun altro voleva affrontare. Tiene un taccuino con ogni palette che ha pubblicato, 41 finora, e vi spiegherà perché quasi tutte contengono esattamente un solo verde.",
       portrait: { pal: ["#D873B3", "#2370E8", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000022000000000000000", "00000000000022222222000000000000", "00000000002222222222220000000000", "00000000022222222222222000000000", "00000000022222222222222000000000", "00000000222222222222222200000000", "00000000222222222222222200000000", "00000000222222222222222200000000", "00000002222122111122122220000000", "00000002221222211222212220000000", "00000002222222222222222220000000", "00000002222112122111122220000000", "00000002222211211211222220000000", "00000022222122211222112222000000", "00000022222111122111122222000000", "00000022222111111111122222000000", "00000022222111122111122222000000", "00000022222211111111222222000000", "00000002222221111112222220000000", "00000002222221111112222220000000", "00000000000011111111000000000000", "00000000000011111111000000000000", "00000000001133111133110000000000", "00000001111111111111111110000000", "00000111111111111111111111100000", "00011111111111111111111111111000", "00111111111111111111111111111100", "00111111111111111111111111111100", "00000000000000000000000000000000"] }
     },
     {
@@ -2544,154 +2546,154 @@ const DATA = {
       name: "Tomás Ikeda-Ruiz",
       role: "Type designer",
       org: "Foundry Ninefold",
-      city: "Lisbon",
+      city: "Lisbona",
       track: "interface",
-      bio: "Tomás draws bitmap and variable type for screens that are small, slow or both. His 5×7 family Kettle ships on two ticket machines and one board game about Mars. He teaches type in the evenings and argues, in public, that the lowercase g is a bug report.",
+      bio: "Tomás disegna caratteri bitmap e variabili per schermi piccoli, lenti o entrambe le cose. La sua famiglia 5×7 Kettle è installata su due biglietterie automatiche e in un gioco da tavolo su Marte. La sera insegna tipografia e sostiene pubblicamente che la g minuscola sia una segnalazione di bug.",
       portrait: { pal: ["#2370E8", "#2BA676", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000222222222000000000000", "00000000002222222222200000000000", "00000000002222222222220000000000", "00000000022222221122222000000000", "00000000021111111112222200000000", "00000000021111111112222200000000", "00000000011111111112222200000000", "00000000011111111112222200000000", "00000000022212222113322200000000", "00000000012211221111211100000000", "00000000012211111111221100000000", "00000000011211111111221000000000", "00000000011111111112221000000000", "00000000011221111112212000000000", "00000000012222221122220000000000", "00000000022222122222110000000000", "00000000022221122222110000000000", "00000000002222222221110000000000", "00000000002222222211112000000000", "00000000000222221111111100000000", "00000000000012111111111100000000", "00000000000112111111111110000000", "00000000000121111111111111110000", "00000000111111111111111111111100", "00000011111211112111111111111110", "00001111112121122221121111111110", "00011111111111221112211111111110", "00111111111111211111111111111110", "00000000000000000000000000000000"] }
     },
     {
       id: "nadia-osei",
       name: "Nadia Osei",
-      role: "Accessibility researcher",
+      role: "Ricercatrice di accessibilità",
       org: "Plainsight Lab",
       city: "Accra",
       track: "interface",
-      bio: "Nadia runs usability studies with screen-reader users, switch users and people who simply zoom to 200%. Her lab has audited more than 300 public-service websites across West Africa. She is fond of keyboard-only Fridays and suspicious of any colour called subtle grey.",
+      bio: "Nadia conduce studi di usabilità con chi usa screen reader, dispositivi a scansione o semplicemente lo zoom al 200%. Il suo laboratorio ha verificato oltre 300 siti di servizi pubblici in Africa occidentale. Ama i venerdì senza mouse e diffida di qualsiasi colore chiamato grigio discreto.",
       portrait: { pal: ["#A98BF7", "#2370E8", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000002222220000000000000", "00000000000222222222200000000000", "00000000022222222222222000000000", "00000000222222222222222200000000", "00000000222222222222222200000000", "00000002222222222222222220000000", "00000002222222222222222220000000", "00000022222222222222222222000000", "00000022222221111112222222000000", "00000022222211111111222222000000", "00000022222211111111222222000000", "00000002222112111121122222000000", "00000002222111211211122220000000", "00000002222122111122122220000000", "00000000221111111111112200000000", "00000000221111111111112200000000", "00000000022111111111122000000000", "00000000020111222211102000000000", "00000000020011222211002000000000", "00000000020011111111002000000000", "00000000000001111110000000000000", "00000000000001111110000000000000", "00000000000001111110000000000000", "00000000000011111111000000000000", "00000000011111111111111000000000", "00000001111111111111111110000000", "00000111111111111111111111100000", "00000111111111111111111111100000", "00001111111111111111111111110000", "00000000000000000000000000000000"] }
     },
     {
       id: "junseo-baek",
       name: "Jun-seo Baek",
-      role: "Display engineer",
+      role: "Ingegnere display",
       org: "Quire Devices",
-      city: "Seoul",
+      city: "Seul",
       track: "render",
-      bio: "Jun-seo designs waveforms for e-paper: the voltage sequences that move a grain of pigment from black to white without ghosting. He has written firmware for 16-level greyscale readers and one very slow clock. Ask him about refresh rates measured in seconds.",
+      bio: "Jun-seo progetta forme d'onda per l'e-paper: le sequenze di tensione che spostano un granello di pigmento dal nero al bianco senza effetto ghosting. Ha scritto il firmware per lettori a 16 livelli di grigio e per un orologio molto lento. Chiedetegli delle frequenze di aggiornamento misurate in secondi.",
       portrait: { pal: ["#2BA676", "#2370E8", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000022222222000000000000", "00000000000222222222200000000000", "00000000002222222222220000000000", "00000000022222222222222000000000", "00000000222222111122222200000000", "00000000222221111112222200000000", "00000000222221111112222200000000", "00000000222221111112222200000000", "00000000222222111122222200000000", "00000000222222211222222200000000", "00000000022122122122122000000000", "00000000022111111111122000000000", "00000000011122211222111000000000", "00000000011111111111111000000000", "00000000001111122111110000000000", "00000000002111111111120000000000", "00000000000111222211100000000000", "00000000000111111111100000000000", "00000000000221111112200000000000", "00000000000221111112200000000000", "00000000000122222222100000000000", "00000000000111111111100000000000", "00000000001111111111110000000000", "00000000011111111111111000000000", "00000001111111111111111110000000", "00001111111111111111111111110000", "00011111111111111111111111111000", "00111111111111111111111111111100", "00000000000000000000000000000000"] }
     },
     {
       id: "priya-ramaswamy",
       name: "Priya Ramaswamy",
-      role: "ML engineer",
+      role: "Ingegnera ML",
       org: "Smallfield",
       city: "Bengaluru",
       track: "systems",
-      bio: "Priya shrinks neural networks until they fit on hardware with less memory than this page. Her team ships 4-bit vision models to agricultural sensors. She treats quantisation like colour reduction: choose the palette, accept the error, then make the error look intentional.",
+      bio: "Priya riduce le reti neurali finché non entrano in hardware con meno memoria di questa pagina. Il suo team distribuisce modelli di visione a 4 bit su sensori agricoli. Tratta la quantizzazione come una riduzione di colore: scegli la palette, accetta l'errore, poi rendi l'errore intenzionale.",
       portrait: { pal: ["#F1E58A", "#FF5A5A", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000222220000000000000", "00000000000022222222200000000000", "00000000000222222222220000000000", "00000000002222222222222000000000", "00000000002222222221122000000000", "00000000022222222211112200000000", "00000000022222222111112200000000", "00000000022222112221222000000000", "00000000022222112211121000000000", "00000000022111111111111000000000", "00000000022111111111111000000000", "00000000022211111111111000000000", "00000000022221111122211000000000", "00000000022221111122210000000000", "00000000022221111111110000000000", "00000000022221121111100000000000", "00000000022221112221000000000000", "00000000022221111222000000000000", "00000000222222111110000000000000", "00000000022222111111100000000000", "00000000122222111111111000000000", "00000011112222111111111110000000", "00000111112222111111111111000000", "00001111112222211111111111100000", "00001111112222211111111111110000", "00011111111222211111111111110000", "00011111111122211111111111110000", "00011111111122211111111111110000", "00000000000000000000000000000000"] }
     },
     {
       id: "leo-marchetti",
       name: "Leo Marchetti",
-      role: "Creative coder and teacher",
-      org: "independent",
-      city: "Turin",
+      role: "Creative coder e docente",
+      org: "indipendente",
+      city: "Torino",
       track: "craft",
-      bio: "Leo makes generative drawings from rules simple enough to run on graph paper. His cellular-automata prints have hung in a library, a launderette and a ferry terminal. He teaches creative coding to teenagers and insists everyone starts with a pencil.",
+      bio: "Leo crea disegni generativi partendo da regole abbastanza semplici da girare su carta a quadretti. Le sue stampe di automi cellulari sono state esposte in una biblioteca, una lavanderia e un terminal traghetti. Insegna creative coding agli adolescenti e insiste perché tutti comincino con una matita.",
       portrait: { pal: ["#22C98A", "#2370E8", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000222200000000000000", "00000000000022222222000000000000", "00000000000222222222200000000000", "00000000000222222222200000000000", "00000000002222222222220000000000", "00000000002222222222220000000000", "00000000022221111112222000000000", "00000000022211111111222000000000", "00000000022212211221122000000000", "00000000022122211222122000000000", "00000000002112111121120000000000", "00000000011111111111111000000000", "00000000001111222211110000000000", "00000000002112222221120000000000", "00000000002112222221120000000000", "00000000000011122111000000000000", "00000000000011111111000000000000", "00000000000031111113000000000000", "00000000000031111113000000000000", "00000000000011111111000000000000", "00000000001221111112210000000000", "00000001111121111112111110000000", "00000011111122222222111111000000", "00000111111121111112111111100000", "00001111111111111111111111110000", "00001111111112111121111111110000", "00001111111112111121111111110000", "00001111111112111121111111110000", "00000000000000000000000000000000"] }
     },
     {
       id: "ines-calderon",
       name: "Inês Calderón",
-      role: "Design systems lead",
+      role: "Responsabile design system",
       org: "Civic Pattern Office",
       city: "Madrid",
       track: "interface",
-      bio: "Inês leads a design system used by 40 municipal services. Her team cut the palette from 112 colours to 8 and lived to talk about it. She writes the documentation first and the components second, and keeps a jar for every time someone asks for just a quick variant.",
+      bio: "Inês guida un design system usato da 40 servizi comunali. Il suo team ha ridotto la palette da 112 colori a 8 ed è sopravvissuto per raccontarlo. Scrive prima la documentazione e poi i componenti, e tiene un barattolo per ogni volta che qualcuno chiede solo una variante veloce.",
       portrait: { pal: ["#FF5A5A", "#A98BF7", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000222200000000000000", "00000000000002222220000000000000", "00000000000002222220000000000000", "00000000000002222220000000000000", "00000000000002222220000000000000", "00000000000002222220000000000000", "00000000000022222222000000000000", "00000000000222211222200000000000", "00000000000221111112200000000000", "00000000000211111111200000000000", "00000000000212111121200000000000", "00000000000212211221200000000000", "00000000001112111121110000000000", "00000000000111111111100000000000", "00000000000111111111100000000000", "00000000002011111111020000000000", "00000000002011122111020000000000", "00000000000201111110200000000000", "00000000000002111120000000000000", "00000000000001222210000000000000", "00000000000011111111000000000000", "00000000000111111111100000000000", "00000000111111111111111100000000", "00000111111111111111111111100000", "00001111111111222211111111110000", "00011111111111111111111111111000", "00011111111111111111111111111000", "00011111111111111111111111111000", "00011111111111111111111111111000", "00000000000000000000000000000000"] }
     },
     {
       id: "kofi-adjei-brandt",
       name: "Kofi Adjei-Brandt",
-      role: "Web performance engineer",
-      org: "independent",
-      city: "Hamburg",
+      role: "Ingegnere web performance",
+      org: "indipendente",
+      city: "Amburgo",
       track: "systems",
-      bio: "Kofi profiles websites for a living and Canvas animations for fun. He once removed 2.1 MB of JavaScript from a single checkout page and got a news homepage to first paint in 0.6 seconds on a 3G phone. His favourite unit is the millisecond.",
+      bio: "Kofi profila siti web di mestiere e animazioni Canvas per divertimento. Una volta ha rimosso 2,1 MB di JavaScript da una singola pagina di checkout e ha portato la home di un giornale al first paint in 0,6 secondi su un telefono 3G. La sua unità di misura preferita è il millisecondo.",
       portrait: { pal: ["#2370E8", "#F1E58A", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000002222200000000000000", "00000000000222222222000000000000", "00000000002222222222200000000000", "00000000002111111222220000000000", "00000000001111111122220000000000", "00000000031111111122220000000000", "00000000031111121122220000000000", "00000000022211212112220000000000", "00000000022211221112210000000000", "00000000011111111112210000000000", "00000000011111111112210000000000", "00000000011221111122130000000000", "00000000022222211222300000000000", "00000000022222122221300000000000", "00000000002221122221333000000000", "00000000002222222211232210000000", "00000000002222222111222221000000", "00000000001222211111223211000000", "00000000031321111111233111000000", "00000000033331111311331111100000", "00000000333231111313331111100000", "00000001333231113333331111100000", "00000011333213313333311111111000", "00000111113311111313311111111100", "00001111111111111111111111111100", "00031111111111111111111111111110", "00031111111111111111111111111110", "00000000000000000000000000000000"] }
     },
     {
       id: "sanna-lindqvist",
       name: "Sanna Lindqvist",
-      role: "Digital archivist",
+      role: "Archivista digitale",
       org: "Northern Software Archive",
       city: "Umeå",
       track: "craft",
-      bio: "Sanna preserves software that no longer has hardware to run on. Her team has catalogued 9,400 games and 600 operating-system images, with emulators and scanned manuals. She thinks a lot about licences, magnetic media and who decides what is worth keeping.",
+      bio: "Sanna preserva software che non ha più hardware su cui girare. Il suo team ha catalogato 9.400 videogiochi e 600 immagini di sistemi operativi, con emulatori e manuali scansionati. Riflette molto su licenze, supporti magnetici e su chi decide cosa valga la pena conservare.",
       portrait: { pal: ["#A98BF7", "#FF5A5A", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000002222200000000000000", "00000000000222333322200000000000", "00000000002233332222220000000000", "00000000022332222112222000000000", "00000000022222211112222000000000", "00000000222221111111222200000000", "00000000222111111111122200000000", "00000000222222211222212200000000", "00000000221222211122212200000000", "00000000222122211222122200000000", "00000000212122122122121200000000", "00000000212111111111121200000000", "00000000211212211221211200000000", "00000000221111122111112200000000", "00000000222111111111122200000000", "00000000222111222211122200000000", "00000000222211111111222200000000", "00000000222221111112222200000000", "00000002222221111112222220000000", "00000002222111111111122220000000", "00000002221111111111112220000000", "00000002221111111111112220000000", "00000000221111111111112200000000", "00000001111111111111111110000000", "00000111111111111111111111100000", "00011111111111111111111111111000", "00011111111111111111111111111000", "00111111111111111111111111111100", "00000000000000000000000000000000"] }
     },
     {
       id: "yusuf-demir",
       name: "Yusuf Demir",
-      role: "Codec engineer",
+      role: "Ingegnere codec",
       org: "Kesit Media",
       city: "Istanbul",
       track: "systems",
-      bio: "Yusuf works on image and video codecs: the maths that decides which details your eyes will not miss. He has contributed to two open image formats and many arguments about chroma subsampling. His closing keynote has fewer slides than minutes.",
+      bio: "Yusuf lavora su codec di immagini e video: la matematica che decide quali dettagli i nostri occhi non noteranno. Ha contribuito a due formati immagine aperti e a parecchie discussioni sul sottocampionamento della crominanza. Il suo keynote di chiusura ha meno slide che minuti.",
       portrait: { pal: ["#F1E58A", "#2370E8", "#0A0A0A", "#FFFFFF"], rows: ["00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000000000000000000000000", "00000000000002222220000000000000", "00000000000021222212000000000000", "00000000000111111111100000000000", "00000000002111111111120000000000", "00000000022111111111122000000000", "00000000022111111111122000000000", "00000000022111111111122000000000", "00000000021122211122112000000000", "00000000321122211222112300000000", "00000000321112111121112300000000", "00000000311111111111111300000000", "00000000011111111111111000000000", "00000000012111222211121000000000", "00000000002122222222120000000000", "00000000002222222212220000000000", "00000000002222222122220000000000", "00000000000222222222200000000000", "00000000000122222222100000000000", "00000000003112222221130000000000", "00000000033111222211133000000000", "00000000113311111111131100000000", "00000011111311111111311111000000", "00001111111331111113311111110000", "01111111111331111113311111111110", "01111111111313311331311111111110", "01111111111333311333311111111110", "01111111111333333333311111111110", "01111111111333333333311111111110", "00000000000000000000000000000000"] }
     }
   ],
   sessions: [
-    { id: "s01", day: "d1", start: "10:00", end: "10:45", room: "hall-a", type: "Keynote", track: "render", speakers: ["mara-velde"], title: "Every pixel is a decision", abstract: "Low resolution is not a limitation you apologise for; it is an editing tool. Mara opens RASTER/27 with twelve before-and-after frames from shipped games and shows where each pixel earned its place, and which ones were cut. Expect palettes, a dithering confession and one slide that is a single pixel." },
-    { id: "s02", day: "d1", start: "11:00", end: "11:40", room: "hall-a", type: "Talk", track: "interface", speakers: ["tomas-ikeda-ruiz"], title: "Drawing type one square at a time", abstract: "How do you make a readable lowercase e from 35 squares? Tomás walks through designing a 5×7 bitmap family: optical corrections at almost zero resolution, spacing rules that survive scaling, and the three letters that always break first. The full design file is shared after the talk." },
-    { id: "s03", day: "d1", start: "11:00", end: "12:30", room: "studio-b", type: "Workshop", track: "craft", speakers: ["leo-marchetti"], title: "Cellular automata by hand", abstract: "Bring a pencil. In 90 minutes we run Rule 30, Rule 90 and a two-state Life variant on graph paper before touching a computer, then port one rule to 40 lines of JavaScript. Capped at 120 people; paper and pens provided." },
-    { id: "s04", day: "d1", start: "13:30", end: "14:15", room: "hall-a", type: "Panel", track: "render", speakers: ["mara-velde", "yusuf-demir", "junseo-baek"], title: "Low-res, high-stakes", abstract: "Ticket machines, e-readers, car dashboards, hospital equipment: many critical screens are tiny and slow. Three engineers compare what they ship when every pixel and every millisecond is accounted for. Moderated by The Low-Res Society." },
-    { id: "s05", day: "d1", start: "14:30", end: "15:10", room: "hall-a", type: "Talk", track: "interface", speakers: ["nadia-osei"], title: "Contrast is not a vibe", abstract: "Nadia shares results from 300 audits: the colour pairs that fail most often, why 4.5:1 is a floor and not a target, and how pixel-art palettes can pass WCAG 2.2 AA without losing their character. With measured examples from this website." },
-    { id: "s06", day: "d1", start: "14:30", end: "16:00", room: "studio-b", type: "Workshop", track: "systems", speakers: ["kofi-adjei-brandt"], title: "Canvas at 120 frames", abstract: "A hands-on profiling session. We take a deliberately slow particle sketch and make it hit an 8.3 ms frame budget: batching draw calls, avoiding layout thrash and pausing work nobody can see. Bring a laptop with Chromium or Firefox. 120 seats." },
-    { id: "s07", day: "d2", start: "10:00", end: "10:40", room: "hall-a", type: "Talk", track: "systems", speakers: ["priya-ramaswamy"], title: "Quantisation is a pixel problem", abstract: "Reducing a model from 32-bit to 4-bit weights is the same trade-off as reducing a photo to 16 colours. Priya shows the parallels (palettes, error diffusion, perceptual weighting) and a vision model that runs on a soil sensor with 512 KB of RAM." },
-    { id: "s08", day: "d2", start: "10:00", end: "11:30", room: "studio-b", type: "Workshop", track: "interface", speakers: ["tomas-ikeda-ruiz"], title: "Build a 7×9 bitmap font", abstract: "Design a digit set and four letters on a 7×9 grid, store them as data and render them in the browser with nothing but rectangles. The same technique draws the giant numerals on this site's front page. 120 seats." },
-    { id: "s09", day: "d2", start: "11:00", end: "11:40", room: "hall-a", type: "Talk", track: "render", speakers: ["junseo-baek"], title: "Sixteen greys", abstract: "E-paper has 16 levels of grey, refreshes in hundreds of milliseconds and holds an image with zero power. Jun-seo explains waveform design, ghosting, and why interfaces for e-ink should animate less and plan more." },
-    { id: "s10", day: "d2", start: "13:30", end: "14:10", room: "hall-a", type: "Talk", track: "interface", speakers: ["ines-calderon"], title: "A design system in eight colours", abstract: "Inês's team cut a municipal palette from 112 colours to 8. This is the story of the audit, the contrast maths, the angry emails and the measured result: 31% fewer support tickets about unreadable forms in the first year." },
-    { id: "s11", day: "d2", start: "13:30", end: "15:00", room: "studio-b", type: "Workshop", track: "render", speakers: ["mara-velde"], title: "Dithering from first principles", abstract: "Ordered, Floyd–Steinberg, Atkinson and blue-noise dithering, implemented one at a time in a shared notebook. Leave with a working image reducer and a feel for when each pattern helps. 120 seats." },
-    { id: "s12", day: "d2", start: "14:30", end: "15:10", room: "hall-a", type: "Talk", track: "craft", speakers: ["sanna-lindqvist"], title: "Saving games nobody can play", abstract: "Magnetic media fades, hardware dies and licences outlive companies. Sanna shows how the Northern Software Archive keeps 9,400 games playable, what it costs each year, and the hard calls about what gets saved first." },
-    { id: "s13", day: "d3", start: "10:00", end: "10:40", room: "hall-a", type: "Talk", track: "craft", speakers: ["leo-marchetti"], title: "Rules that draw", abstract: "A tour of generative grid systems: truchet tiles, wave-function collapse and the 40-line rule behind every pattern on the RASTER/27 poster wall. Leo live-codes three variations and leaves the source on screen." },
-    { id: "s14", day: "d3", start: "10:00", end: "11:30", room: "studio-b", type: "Workshop", track: "interface", speakers: ["nadia-osei"], title: "Audit with a keyboard", abstract: "Unplug your mouse. In 90 minutes we audit three common page types using only Tab, Shift+Tab, Enter, Space and the arrow keys, logging every trap and invisible focus ring. You leave with a one-page checklist. 120 seats." },
-    { id: "s15", day: "d3", start: "11:00", end: "11:40", room: "hall-a", type: "Talk", track: "systems", speakers: ["kofi-adjei-brandt"], title: "Frame budget: 8.3 ms", abstract: "At 120 Hz the browser gives you 8.3 milliseconds per frame, minus its own work. Kofi breaks down where that time goes on a mid-range phone and shows six fixes, each measured before and after." },
-    { id: "s16", day: "d3", start: "13:30", end: "14:15", room: "hall-a", type: "Panel", track: "craft", speakers: ["sanna-lindqvist", "leo-marchetti", "ines-calderon"], title: "Who keeps the pixels?", abstract: "An archivist, an artist and a public-sector designer on ownership, licences and maintenance: who is responsible for digital work after launch day, and what does it cost to look after it for 20 years?" },
-    { id: "s17", day: "d3", start: "13:30", end: "15:00", room: "studio-b", type: "Workshop", track: "systems", speakers: ["priya-ramaswamy"], title: "Shrink a model until it breaks", abstract: "Take a small image classifier, quantise it step by step from 32 bits to 2, and chart accuracy against size until you find the cliff together. Python notebooks provided; no GPU required. 120 seats." },
-    { id: "s18", day: "d3", start: "15:30", end: "16:30", room: "hall-a", type: "Keynote", track: "systems", speakers: ["yusuf-demir"], title: "What the codec threw away", abstract: "Every compressed image is a list of decisions about what you will not notice. Yusuf closes RASTER/27 by putting the discarded detail back on screen (chroma, high frequencies, banding) and asking what our tools should keep." }
+    { id: "s01", day: "d1", start: "10:00", end: "10:45", room: "hall-a", type: "Keynote", track: "render", speakers: ["mara-velde"], title: "Ogni pixel è una decisione", abstract: "La bassa risoluzione non è un limite di cui scusarsi; è uno strumento di editing. Mara apre RASTER/27 con dodici fotogrammi prima-e-dopo tratti da giochi pubblicati e mostra dove ogni pixel si è guadagnato il posto, e quali sono stati tagliati. Aspettatevi palette, una confessione sul dithering e una slide fatta di un solo pixel." },
+    { id: "s02", day: "d1", start: "11:00", end: "11:40", room: "hall-a", type: "Talk", track: "interface", speakers: ["tomas-ikeda-ruiz"], title: "Disegnare caratteri un quadrato alla volta", abstract: "Come si disegna una e minuscola leggibile con 35 quadrati? Tomás ripercorre la progettazione di una famiglia bitmap 5×7: correzioni ottiche a risoluzione quasi nulla, regole di spaziatura che reggono al ridimensionamento e le tre lettere che si rompono sempre per prime. Il file di progetto completo sarà condiviso dopo il talk." },
+    { id: "s03", day: "d1", start: "11:00", end: "12:30", room: "studio-b", type: "Workshop", track: "craft", speakers: ["leo-marchetti"], title: "Automi cellulari a mano", abstract: "Portate una matita. In 90 minuti eseguiremo la Regola 30, la Regola 90 e una variante a due stati di Life su carta a quadretti prima di toccare un computer, poi porteremo una regola in 40 righe di JavaScript. Massimo 120 partecipanti; carta e penne fornite." },
+    { id: "s04", day: "d1", start: "13:30", end: "14:15", room: "hall-a", type: "Panel", track: "render", speakers: ["mara-velde", "yusuf-demir", "junseo-baek"], title: "Bassa risoluzione, alta posta in gioco", abstract: "Biglietterie, e-reader, cruscotti d'auto, apparecchiature ospedaliere: molti schermi critici sono minuscoli e lenti. Tre ingegneri confrontano ciò che realizzano quando ogni pixel e ogni millisecondo contano. Modera The Low-Res Society." },
+    { id: "s05", day: "d1", start: "14:30", end: "15:10", room: "hall-a", type: "Talk", track: "interface", speakers: ["nadia-osei"], title: "Il contrasto non è una sensazione", abstract: "Nadia condivide i risultati di 300 audit: le coppie di colori che falliscono più spesso, perché 4,5:1 è un minimo e non un obiettivo e come le palette pixel-art possano rispettare WCAG 2.2 AA senza perdere carattere. Con esempi misurati da questo sito." },
+    { id: "s06", day: "d1", start: "14:30", end: "16:00", room: "studio-b", type: "Workshop", track: "systems", speakers: ["kofi-adjei-brandt"], title: "Canvas a 120 fotogrammi", abstract: "Una sessione pratica di profilazione. Prenderemo uno sketch di particelle volutamente lento e lo porteremo a rispettare un budget di 8,3 ms per fotogramma: raggruppando le chiamate di disegno, evitando il layout thrashing e sospendendo il lavoro che nessuno vede. Portate un portatile con Chromium o Firefox. 120 posti." },
+    { id: "s07", day: "d2", start: "10:00", end: "10:40", room: "hall-a", type: "Talk", track: "systems", speakers: ["priya-ramaswamy"], title: "La quantizzazione è un problema di pixel", abstract: "Ridurre i pesi di un modello da 32 bit a 4 bit è lo stesso compromesso che ridurre una foto a 16 colori. Priya mostra i paralleli (palette, diffusione dell'errore, pesatura percettiva) e un modello di visione che gira su un sensore del suolo con 512 KB di RAM." },
+    { id: "s08", day: "d2", start: "10:00", end: "11:30", room: "studio-b", type: "Workshop", track: "interface", speakers: ["tomas-ikeda-ruiz"], title: "Costruire un font bitmap 7×9", abstract: "Progettate un set di cifre e quattro lettere su una griglia 7×9, salvatele come dati e disegnatele nel browser usando solo rettangoli. È la stessa tecnica che traccia i grandi numeri sulla home di questo sito. 120 posti." },
+    { id: "s09", day: "d2", start: "11:00", end: "11:40", room: "hall-a", type: "Talk", track: "render", speakers: ["junseo-baek"], title: "Sedici grigi", abstract: "L'e-paper ha 16 livelli di grigio, si aggiorna in centinaia di millisecondi e mantiene l'immagine senza consumo elettrico. Jun-seo spiega il design delle forme d'onda, il ghosting e perché le interfacce e-ink dovrebbero animare meno e progettare meglio." },
+    { id: "s10", day: "d2", start: "13:30", end: "14:10", room: "hall-a", type: "Talk", track: "interface", speakers: ["ines-calderon"], title: "Un design system in otto colori", abstract: "Il team di Inês ha ridotto una palette comunale da 112 colori a 8. È il racconto dell'audit, dei calcoli sul contrasto, delle email arrabbiate e del risultato misurato: 31% in meno di ticket di supporto per moduli illeggibili nel primo anno." },
+    { id: "s11", day: "d2", start: "13:30", end: "15:00", room: "studio-b", type: "Workshop", track: "render", speakers: ["mara-velde"], title: "Dithering dai principi primi", abstract: "Dithering ordinato, Floyd–Steinberg, Atkinson e blue-noise, implementati uno alla volta in un notebook condiviso. Uscirete con un riduttore d'immagini funzionante e con il senso di quando ogni pattern aiuta davvero. 120 posti." },
+    { id: "s12", day: "d2", start: "14:30", end: "15:10", room: "hall-a", type: "Talk", track: "craft", speakers: ["sanna-lindqvist"], title: "Salvare giochi che nessuno può giocare", abstract: "I supporti magnetici si degradano, l'hardware muore e le licenze sopravvivono alle aziende. Sanna racconta come il Northern Software Archive mantenga giocabili 9.400 titoli, quanto costa ogni anno e le scelte difficili su cosa salvare per primo." },
+    { id: "s13", day: "d3", start: "10:00", end: "10:40", room: "hall-a", type: "Talk", track: "craft", speakers: ["leo-marchetti"], title: "Regole che disegnano", abstract: "Un viaggio nei sistemi generativi su griglia: tessere di Truchet, wave-function collapse e la regola di 40 righe dietro ogni motivo della parete di poster di RASTER/27. Leo scrive tre varianti dal vivo e lascia il sorgente sullo schermo." },
+    { id: "s14", day: "d3", start: "10:00", end: "11:30", room: "studio-b", type: "Workshop", track: "interface", speakers: ["nadia-osei"], title: "Audit con la tastiera", abstract: "Scollegate il mouse. In 90 minuti verificheremo tre tipi comuni di pagina usando solo Tab, Maiusc+Tab, Invio, Spazio e le frecce, annotando ogni trappola e ogni anello di focus invisibile. Porterete a casa una checklist di una pagina. 120 posti." },
+    { id: "s15", day: "d3", start: "11:00", end: "11:40", room: "hall-a", type: "Talk", track: "systems", speakers: ["kofi-adjei-brandt"], title: "Budget per fotogramma: 8,3 ms", abstract: "A 120 Hz il browser concede 8,3 millisecondi per fotogramma, meno il proprio lavoro. Kofi scompone dove finisce quel tempo su uno smartphone di fascia media e mostra sei correzioni, ciascuna misurata prima e dopo." },
+    { id: "s16", day: "d3", start: "13:30", end: "14:15", room: "hall-a", type: "Panel", track: "craft", speakers: ["sanna-lindqvist", "leo-marchetti", "ines-calderon"], title: "Chi custodisce i pixel?", abstract: "Un'archivista, un artista e una designer del settore pubblico discutono di proprietà, licenze e manutenzione: chi risponde del lavoro digitale dopo il lancio e quanto costa prendersene cura per 20 anni?" },
+    { id: "s17", day: "d3", start: "13:30", end: "15:00", room: "studio-b", type: "Workshop", track: "systems", speakers: ["priya-ramaswamy"], title: "Rimpicciolire un modello finché si rompe", abstract: "Prendete un piccolo classificatore d'immagini, quantizzatelo passo dopo passo da 32 bit a 2 e tracciate accuratezza e dimensione fino a trovare insieme il punto di rottura. Notebook Python forniti; nessuna GPU richiesta. 120 posti." },
+    { id: "s18", day: "d3", start: "15:30", end: "16:30", room: "hall-a", type: "Keynote", track: "systems", speakers: ["yusuf-demir"], title: "Cosa ha buttato via il codec", abstract: "Ogni immagine compressa è una lista di decisioni su ciò che non noterete. Yusuf chiude RASTER/27 rimettendo sullo schermo i dettagli scartati (crominanza, alte frequenze, banding) e chiedendo cosa dovrebbero conservare i nostri strumenti." }
   ],
   breaks: [
-    { day: "d1", start: "09:00", end: "10:00", room: "foyer", title: "Doors and badge pickup" },
-    { day: "d1", start: "12:30", end: "13:30", room: "foyer", title: "Lunch" },
-    { day: "d1", start: "18:00", end: "21:00", room: "rooftop", title: "Night Grid: drinks on the roof" },
-    { day: "d2", start: "09:30", end: "10:00", room: "foyer", title: "Doors and coffee" },
-    { day: "d2", start: "12:30", end: "13:30", room: "foyer", title: "Lunch" },
-    { day: "d2", start: "17:00", end: "19:00", room: "foyer", title: "Badge swap (bring the badge you made on this site)" },
-    { day: "d3", start: "09:30", end: "10:00", room: "foyer", title: "Doors and coffee" },
-    { day: "d3", start: "12:30", end: "13:30", room: "foyer", title: "Lunch" },
-    { day: "d3", start: "16:30", end: "17:30", room: "foyer", title: "Closing drinks" }
+    { day: "d1", start: "09:00", end: "10:00", room: "foyer", title: "Apertura porte e ritiro badge" },
+    { day: "d1", start: "12:30", end: "13:30", room: "foyer", title: "Pranzo" },
+    { day: "d1", start: "18:00", end: "21:00", room: "rooftop", title: "Night Grid: drink in terrazza" },
+    { day: "d2", start: "09:30", end: "10:00", room: "foyer", title: "Apertura porte e caffè" },
+    { day: "d2", start: "12:30", end: "13:30", room: "foyer", title: "Pranzo" },
+    { day: "d2", start: "17:00", end: "19:00", room: "foyer", title: "Scambio badge (porta quello che hai creato su questo sito)" },
+    { day: "d3", start: "09:30", end: "10:00", room: "foyer", title: "Apertura porte e caffè" },
+    { day: "d3", start: "12:30", end: "13:30", room: "foyer", title: "Pranzo" },
+    { day: "d3", start: "16:30", end: "17:30", room: "foyer", title: "Brindisi di chiusura" }
   ],
   tickets: [
-    { id: "three-day", name: "Three-day pass", price: 420, allocation: 440, sold: 318, left: 122, includes: "All 18 sessions, workshop sign-up, lunch on 3 days, Night Grid", color: "#2370E8" },
-    { id: "day", name: "Day pass", price: 190, allocation: 120, sold: 104, left: 16, includes: "One day of your choice, its sessions and lunch", color: "#D873B3" },
-    { id: "community", name: "Community pass", price: 95, allocation: 80, sold: 66, left: 14, includes: "All 3 days for students, unwaged people and open-source maintainers", color: "#2BA676" }
+    { id: "three-day", name: "Pass tre giorni", price: 420, allocation: 440, sold: 318, left: 122, includes: "Tutte le 18 sessioni, iscrizione ai workshop, pranzo nei 3 giorni, Night Grid", color: "#2370E8" },
+    { id: "day", name: "Pass giornaliero", price: 190, allocation: 120, sold: 104, left: 16, includes: "Una giornata a scelta, relative sessioni e pranzo", color: "#D873B3" },
+    { id: "community", name: "Pass community", price: 95, allocation: 80, sold: 66, left: 14, includes: "Tutti e 3 i giorni per studenti, persone disoccupate e manutentori open-source", color: "#2BA676" }
   ],
   faq: [
-    { q: "Is RASTER/27 real?", a: "No. It is a fictional conference made as a design study. Nothing on this site can be bought, and the reserve button only shows you a confirmation." },
-    { q: "What does a pass include?", a: "Every session on the days your pass covers, lunch, coffee, and a seat in either room until it is full. Workshops need a free sign-up on the day because Studio B holds 120 people." },
-    { q: "Is the venue step-free?", a: "Yes. Every room is step-free or reachable by lift. Hall A has a hearing loop, and every Hall A session has live captions." },
-    { q: "Are talks recorded?", a: "All Hall A sessions are recorded and published within 14 days. Workshops are not recorded." },
-    { q: "Is there a code of conduct?", a: "Yes. Six volunteers in yellow lanyards handle reports in person, by email or by text message, during all opening hours." },
-    { q: "Can I get a refund?", a: "Full refunds until 15 August 2027. Name changes are free at any time." }
+    { q: "RASTER/27 è reale?", a: "No. È una conferenza immaginaria creata come studio di design. Su questo sito non si può acquistare nulla e il pulsante di prenotazione mostra solo una conferma." },
+    { q: "Cosa include un pass?", a: "Tutte le sessioni dei giorni coperti dal pass, pranzo, caffè e un posto in entrambe le sale fino a esaurimento. I workshop richiedono una registrazione gratuita in giornata perché Studio B ospita 120 persone." },
+    { q: "La sede è priva di barriere architettoniche?", a: "Sì. Ogni sala è priva di gradini o raggiungibile con l'ascensore. Hall A dispone di impianto a induzione magnetica e ogni sessione in Hall A ha i sottotitoli dal vivo." },
+    { q: "I talk vengono registrati?", a: "Tutte le sessioni in Hall A vengono registrate e pubblicate entro 14 giorni. I workshop non sono registrati." },
+    { q: "Esiste un codice di condotta?", a: "Sì. Sei volontari con cordino giallo gestiscono le segnalazioni di persona, via email o SMS durante tutto l'orario di apertura." },
+    { q: "Posso ottenere un rimborso?", a: "Rimborso completo fino al 15 agosto 2027. Il cambio nominativo è sempre gratuito." }
   ],
   venuePlan: [
     { id: "hall-a", label: "Hall A", x: 1, y: 1, w: 22, h: 14, fill: "#2370E8", text: "#FFFFFF" },
     { id: "studio-b", label: "Studio B", x: 24, y: 1, w: 15, h: 9, fill: "#D873B3", text: "#0A0A0A" },
-    { id: "quiet", label: "Quiet", chip: "L1", x: 24, y: 11, w: 7, h: 4, fill: "#A98BF7", text: "#0A0A0A" },
-    { id: "cloak", label: "Cloak", x: 32, y: 11, w: 7, h: 4, fill: "#FF5A5A", text: "#0A0A0A" },
+    { id: "quiet", label: "Calma", chip: "P1", x: 24, y: 11, w: 7, h: 4, fill: "#A98BF7", text: "#0A0A0A" },
+    { id: "cloak", label: "Guard.", x: 32, y: 11, w: 7, h: 4, fill: "#FF5A5A", text: "#0A0A0A" },
     { id: "foyer", label: "Foyer", x: 1, y: 16, w: 38, h: 7, fill: "#2BA676", text: "#0A0A0A" },
-    { id: "rooftop", label: "Rooftop", chip: "L3", x: 30, y: 17, w: 8, h: 5, fill: "#22C98A", text: "#0A0A0A" }
+    { id: "rooftop", label: "Terrazza", chip: "P3", x: 30, y: 17, w: 8, h: 5, fill: "#22C98A", text: "#0A0A0A" }
   ],
   posterChips: {
     tl: [
       { text: "2027 RASTER :", indent: 0 },
-      { text: "«Fifteen to Seventeen»", indent: 1 },
-      { text: "Graphics, Type", indent: 0 },
-      { text: "Interfaces, Systems", indent: 2 }
+      { text: "«Dal quindici al diciassette»", indent: 1 },
+      { text: "Grafica, Tipografia", indent: 0 },
+      { text: "Interfacce, Sistemi", indent: 2 }
     ],
     mr: [
       { text: "10.00–16.30,", indent: 1 },
-      { text: "SEPT.15–", indent: 0 },
+      { text: "SETT.15–", indent: 0 },
       { text: "17, 2027", indent: 2 }
     ],
     bl: [
@@ -2702,60 +2704,60 @@ const DATA = {
   },
   copy: {
     siteTitleSuffix: " — RASTER/27",
-    homeTitle: "RASTER/27 — 15–17 September 2027, Rotterdam",
-    heroH1: "RASTER/27, a three-day conference on pixels, type, interfaces and systems. 15–17 September 2027, Dock Hall, Rotterdam.",
+    homeTitle: "RASTER/27 — 15–17 settembre 2027, Rotterdam",
+    heroH1: "RASTER/27, tre giorni di conferenza su pixel, tipografia, interfacce e sistemi. 15–17 settembre 2027, Dock Hall, Rotterdam.",
     heroAddress: ["Dock Hall", "3029 AK Rotterdam", "NL"],
     heroDate: "15–17.09.2027",
     heroTimes: ["10.00 CEST", "16.30 CEST"],
     heroCycle: [
-      { desktop: "15/17", mobile: ["15/", "17"], caption: "(Dates)" },
-      { desktop: "09/27", mobile: ["09/", "27"], caption: "(Month, year)" },
-      { desktop: "3DAYS", mobile: ["3", "DAYS"], caption: "(Duration)" }
+      { desktop: "15/17", mobile: ["15/", "17"], caption: "(Date)" },
+      { desktop: "09/27", mobile: ["09/", "27"], caption: "(Mese, anno)" },
+      { desktop: "3 GG", mobile: ["3", "GG"], caption: "(Durata)" }
     ],
     heroSplit: [
-      { left: "", right: "Starting on a Wednesday at the end of the summer," },
-      { left: "Ten people who draw with squares", right: "and the systems under them" },
-      { left: "RASTER/27", right: "" },
-      { left: "will talk graphics, type,", right: "interfaces and code that runs in 8.3 ms" },
-      { left: "for 640 people", right: "in a former harbour shed in Rotterdam" }
+      { left: "", right: "Da un mercoledì di fine estate," },
+      { left: "dieci persone che disegnano coi pixel", right: "e con i sistemi che li reggono" },
+      { left: "salgono sul palco di RASTER/27", right: "" },
+      { left: "tra grafica, tipografia,", right: "interfacce e codice da 8,3 ms" },
+      { left: "davanti a 640 persone", right: "in un magazzino portuale di Rotterdam" }
     ],
-    heroFinal: "from 15 September.",
-    aboutLead: "RASTER/27 is three days about resolution: how much detail a thing needs, and who decides. Graphics, type, interfaces and the systems underneath, from people who ship them.",
-    aboutP1: "Every talk is 40 minutes, every workshop 90, every keynote has a single speaker and no sponsor slot. Hall A holds 520 people and Studio B holds 120, so nobody watches from a corridor.",
-    aboutP2: "The Low-Res Society runs RASTER/27 with volunteers. Sessions are captioned live, the venue is step-free, and there is a quiet room on level 1 with twelve seats and dim light.",
-    tracksLead: "Four tracks. Pick one, or wander between rooms.",
-    daysLead: "Resolution on Wednesday, palette on Thursday, motion on Friday.",
-    speakersLead: "Ten speakers. Each gets a room full of people who care about the same tiny details.",
-    posterLeftHead: ["2027", "RASTER", "Three days on", "resolution", "«Fifteen to Seventeen»"],
+    heroFinal: "dal 15 al 17 settembre.",
+    aboutLead: "RASTER/27 è tre giorni dedicati alla risoluzione: di quanto dettaglio ha bisogno una cosa, e chi lo decide. Grafica, tipografia, interfacce e i sistemi sottostanti, raccontati da chi li costruisce.",
+    aboutP1: "Ogni talk dura 40 minuti, ogni workshop 90, ogni keynote ha un solo relatore e nessuno spazio sponsorizzato. Hall A ospita 520 persone e Studio B 120, così nessuno guarda dal corridoio.",
+    aboutP2: "The Low-Res Society organizza RASTER/27 con i volontari. Le sessioni sono sottotitolate dal vivo, la sede è senza barriere e c'è una sala silenziosa al piano 1 con dodici posti e luce soffusa.",
+    tracksLead: "Quattro percorsi. Scegline uno o spostati tra le sale.",
+    daysLead: "Risoluzione mercoledì, palette giovedì, movimento venerdì.",
+    speakersLead: "Dieci relatori. Ciascuno con una sala piena di persone che tengono agli stessi piccoli dettagli.",
+    posterLeftHead: ["2027", "RASTER", "Tre giorni sulla", "risoluzione", "«Dal quindici al diciassette»"],
     posterRightHead: [
       "Dock Hall, Kanaalkade 29",
-      "3029 AK Rotterdam, level 0 and 3",
-      "Graphics, type, interfaces, systems",
-      "Talks 10.00–16.30 CEST",
-      "15–17 September 2027"
+      "3029 AK Rotterdam, piano 0 e 3",
+      "Grafica, tipografia, interfacce, sistemi",
+      "Talk 10.00–16.30 CEST",
+      "15–17 settembre 2027"
     ],
-    scheduleTitle: "Three days, two rooms.",
-    scheduleLead: "All times CEST. Hall A sessions are captioned and recorded. Workshops in Studio B need a free sign-up on the day.",
-    speakersTitle: "Ten people, 18 sessions.",
-    speakersLeadPage: "Hover a portrait to swap its colours. Each portrait is a 32 × 32 grid of four colours.",
-    talksTitle: "18 sessions, every abstract.",
-    talksLead: "Search by title, speaker or word. Press a row to read the abstract.",
+    scheduleTitle: "Tre giorni, due sale.",
+    scheduleLead: "Tutti gli orari sono CEST. Le sessioni in Hall A sono sottotitolate e registrate. I workshop in Studio B richiedono registrazione gratuita in giornata.",
+    speakersTitle: "Dieci persone, 18 sessioni.",
+    speakersLeadPage: "Passa sopra un ritratto per scambiarne i colori. Ogni ritratto è una griglia 32 × 32 di quattro colori.",
+    talksTitle: "18 sessioni, tutti gli abstract.",
+    talksLead: "Cerca per titolo, relatore o parola chiave. Premi una riga per leggere l'abstract.",
     venueTitle: "Dock Hall",
-    venueLead: "Kanaalkade 29, 3029 AK Rotterdam. A harbour shed from 1931 with a new roof and a lift.",
-    venueGettingThere: "Twelve minutes on foot from the central station along the canal. Bike parking for 300 bikes at the north door. No car park; the closest public garage is 600 m away.",
+    venueLead: "Kanaalkade 29, 3029 AK Rotterdam. Un magazzino portuale del 1931 con tetto nuovo e ascensore.",
+    venueGettingThere: "Dodici minuti a piedi dalla stazione centrale lungo il canale. Parcheggio per 300 biciclette all'ingresso nord. Nessun parcheggio auto; il garage pubblico più vicino dista 600 m.",
     venueAccess: [
-      "Step-free entrance and lift to every level",
-      "Hearing loop and live captions in Hall A",
-      "Quiet room on level 1, 12 seats",
-      "Gender-neutral toilets on every level",
-      "Free cloakroom, 08.30–21.30"
+      "Ingresso senza barriere e ascensore a ogni piano",
+      "Impianto a induzione magnetica e sottotitoli dal vivo in Hall A",
+      "Sala silenziosa al piano 1, 12 posti",
+      "Bagni gender-neutral a ogni piano",
+      "Guardaroba gratuito, 08.30–21.30"
     ],
-    badgeTitle: "Make a badge",
-    badgeLead: "Draw a 16 × 16 sprite, add your name, and bring it to the badge swap on Thursday at 17.00.",
-    colophon: "Set in Inter Tight (Google Fonts) and the RASTER 7×9 bitmap, drawn as rectangles in code. Portraits: AI-generated images reduced to 32 × 32 grids of four colours. Organised, in fiction, by The Low-Res Society.",
-    honesty: "RASTER/27 is a fictional conference made as a design study. The organiser, venue, speakers and talks are invented; any resemblance to real people is coincidental. Nothing on this site can be bought.",
-    version: "© 2026 design study · v1.0",
-    countdownOver: "The conference has started. Or, given that it is fictional, it has not."
+    badgeTitle: "Crea un badge",
+    badgeLead: "Disegna uno sprite 16 × 16, aggiungi il tuo nome e portalo allo scambio badge di giovedì alle 17.00.",
+    colophon: "Composto in Inter Tight (Google Fonts) e nel bitmap RASTER 7×9, disegnato come rettangoli via codice. Ritratti: immagini generate con AI ridotte a griglie 32 × 32 di quattro colori. Organizzato, nella finzione, da The Low-Res Society.",
+    honesty: "RASTER/27 è una conferenza immaginaria creata come studio di design. L'organizzazione, la sede, i relatori e i talk sono inventati; ogni somiglianza con persone reali è puramente casuale. Su questo sito non si può acquistare nulla.",
+    version: "© 2026 studio di design · v1.0",
+    countdownOver: "La conferenza è iniziata. Oppure, visto che è immaginaria, no."
   }
 };
 
@@ -2766,15 +2768,15 @@ const APP = (() => {
     DATA.tokens.lavender, DATA.tokens.coral, DATA.tokens.mint
   ];
   const BADGE_PALETTE = [
-    { id: "0", name: "ink", hex: DATA.tokens.ink },
-    { id: "1", name: "paper", hex: DATA.tokens.paper },
-    { id: "2", name: "sodium", hex: DATA.tokens.sodium },
-    { id: "3", name: "blue", hex: DATA.tokens.blue },
-    { id: "4", name: "pink", hex: DATA.tokens.pink },
-    { id: "5", name: "green", hex: DATA.tokens.green },
-    { id: "6", name: "lavender", hex: DATA.tokens.lavender },
-    { id: "7", name: "coral", hex: DATA.tokens.coral },
-    { id: "8", name: "mint", hex: DATA.tokens.mint }
+    { id: "0", name: "inchiostro", hex: DATA.tokens.ink },
+    { id: "1", name: "carta", hex: DATA.tokens.paper },
+    { id: "2", name: "sodio", hex: DATA.tokens.sodium },
+    { id: "3", name: "blu", hex: DATA.tokens.blue },
+    { id: "4", name: "rosa", hex: DATA.tokens.pink },
+    { id: "5", name: "verde", hex: DATA.tokens.green },
+    { id: "6", name: "lavanda", hex: DATA.tokens.lavender },
+    { id: "7", name: "corallo", hex: DATA.tokens.coral },
+    { id: "8", name: "menta", hex: DATA.tokens.mint }
   ];
 
   // Helpers
@@ -2932,7 +2934,7 @@ const APP = (() => {
     ticketDay: "",
     ticketError: false,
     badge: Object.assign(
-      { grid: defaultBadgeGrid(), name: "Your name" },
+      { grid: defaultBadgeGrid(), name: "Il tuo nome" },
       storageGet("raster27.badge", {})
     ),
     routeCleanup: []
@@ -2945,7 +2947,7 @@ const APP = (() => {
   if (typeof state.badge.grid !== "string" || state.badge.grid.length !== 256) {
     state.badge.grid = defaultBadgeGrid();
   }
-  if (typeof state.badge.name !== "string") state.badge.name = "Your name";
+  if (typeof state.badge.name !== "string") state.badge.name = "Il tuo nome";
 
   function toggleAgenda(sessionId) {
     const idx = state.agenda.indexOf(sessionId);
@@ -3024,7 +3026,7 @@ const APP = (() => {
     state.motionOn = Boolean(on);
     storageSet("raster27.motion", state.motionOn);
     document.documentElement.classList.toggle("motion-on", state.motionOn);
-    const label = state.motionOn ? "(Motion: on)" : "(Motion: off)";
+    const label = state.motionOn ? "(Movimento: sì)" : "(Movimento: no)";
     const dBtn = document.getElementById("motion-toggle-desktop");
     const mBtn = document.getElementById("motion-toggle-mobile");
     [dBtn, mBtn].forEach(btn => {
@@ -3391,15 +3393,15 @@ const APP = (() => {
       </div>
       <div class="grid footer-cols">
         <div class="footer-block">
-          <p class="t-micro footer-block-head">(Where)</p>
+          <p class="t-micro footer-block-head">(Dove)</p>
           <p class="t-small">${esc(DATA.meta.venue.name)}<br>${esc(DATA.meta.venue.street)}<br>${esc(DATA.meta.venue.city)}<br>${esc(DATA.meta.venue.country)}</p>
         </div>
         <div class="footer-block">
-          <p class="t-micro footer-block-head">(When)</p>
-          <p class="t-small">Wednesday 15 – Friday 17 September 2027<br>Talks 10.00–16.30 CEST</p>
+          <p class="t-micro footer-block-head">(Quando)</p>
+          <p class="t-small">Mercoledì 15 – Venerdì 17 settembre 2027<br>Talk 10.00–16.30 CEST</p>
         </div>
         <div class="footer-block">
-          <p class="t-micro footer-block-head">(Pages)</p>
+          <p class="t-micro footer-block-head">(Pagine)</p>
           <ul class="footer-nav-list">
             ${DATA.nav.map(n => `<li><a class="btn-text t-small u-anim" href="${esc(n.href)}">(${esc(n.label)})</a></li>`).join("")}
           </ul>
@@ -3868,19 +3870,19 @@ const APP = (() => {
     for (let i = 0; i < total; i++) {
       let tier = "open";
       let color = DATA.tokens.sodium;
-      let label = `Seat ${i + 1} of ${total} · open`;
+      let label = `Posto ${i + 1} di ${total} · disponibile`;
       if (i < three.sold) {
         tier = "three-day";
         color = three.color;
-        label = `Seat ${i + 1} of ${total} · three-day pass, sold`;
+        label = `Posto ${i + 1} di ${total} · pass tre giorni, venduto`;
       } else if (i < three.sold + day.sold) {
         tier = "day";
         color = day.color;
-        label = `Seat ${i + 1} of ${total} · day pass, sold`;
+        label = `Posto ${i + 1} di ${total} · pass giornaliero, venduto`;
       } else if (i < three.sold + day.sold + comm.sold) {
         tier = "community";
         color = comm.color;
-        label = `Seat ${i + 1} of ${total} · community pass, sold`;
+        label = `Posto ${i + 1} di ${total} · pass community, venduto`;
       }
       cellsMeta.push({ idx: i, tier, color, label });
     }
@@ -3904,16 +3906,16 @@ const APP = (() => {
 
     container.innerHTML = `
       <figure class="capacity-fig">
-        <div class="capacity-svg-wrap" tabindex="0" role="img" aria-label="Capacity grid: ${soldTotal} of ${total} passes sold, ${openTotal} open. Use arrow keys to inspect cells.">
+        <div class="capacity-svg-wrap" tabindex="0" role="img" aria-label="Griglia capienza: ${soldTotal} pass venduti su ${total}, ${openTotal} disponibili. Usa le frecce per ispezionare le celle.">
           <svg class="capacity-svg" viewBox="0 0 ${vbW} ${vbH}" shape-rendering="crispEdges" aria-hidden="true">${rects}<rect id="cap-focus-ring" x="0" y="0" width="${cell}" height="${cell}" fill="none" stroke="${DATA.tokens.ink}" stroke-width="2" visibility="hidden"/></svg>
         </div>
-        <figcaption class="t-micro" style="margin-top:8px;">(Fig. 1 — Capacity: ${total} cells, one per pass.)</figcaption>
+        <figcaption class="t-micro" style="margin-top:8px;">(Fig. 1 — Capienza: ${total} celle, una per pass.)</figcaption>
         <ul class="capacity-legend t-micro">
-          <li class="legend-item"><span class="legend-swatch" style="background:${three.color}"></span>Three-day pass, ${three.sold} sold</li>
-          <li class="legend-item"><span class="legend-swatch" style="background:${day.color}"></span>Day pass, ${day.sold} sold</li>
-          <li class="legend-item"><span class="legend-swatch" style="background:${comm.color}"></span>Community pass, ${comm.sold} sold</li>
-          <li class="legend-item"><span class="legend-swatch" style="background:${DATA.tokens.sodium}"></span>Open, ${openTotal}</li>
-          ${o.withSelection ? `<li class="legend-item"><span class="legend-swatch" style="background:${DATA.tokens.ink}"></span>Selected</li>` : ""}
+          <li class="legend-item"><span class="legend-swatch" style="background:${three.color}"></span>Pass tre giorni, ${three.sold} venduti</li>
+          <li class="legend-item"><span class="legend-swatch" style="background:${day.color}"></span>Pass giornaliero, ${day.sold} venduti</li>
+          <li class="legend-item"><span class="legend-swatch" style="background:${comm.color}"></span>Pass community, ${comm.sold} venduti</li>
+          <li class="legend-item"><span class="legend-swatch" style="background:${DATA.tokens.sodium}"></span>Disponibili, ${openTotal}</li>
+          ${o.withSelection ? `<li class="legend-item"><span class="legend-swatch" style="background:${DATA.tokens.ink}"></span>Selezionati</li>` : ""}
         </ul>
       </figure>
     `;
@@ -3996,7 +3998,7 @@ const APP = (() => {
       }
       const idx = Number(rectEl.dataset.ci);
       const isSel = idx >= soldTotal && (idx - soldTotal) < selectedOverlay;
-      const msg = isSel ? `Seat ${idx + 1} of ${total} · selected` : cellsMeta[idx].label;
+      const msg = isSel ? `Posto ${idx + 1} di ${total} · selezionato` : cellsMeta[idx].label;
       showTip(rectEl.getBoundingClientRect(), msg, false);
     });
     svg.addEventListener("pointerleave", hideTip);
@@ -4012,7 +4014,7 @@ const APP = (() => {
       focusRing.setAttribute("height", String(cell + 2));
       focusRing.setAttribute("visibility", "visible");
       const isSel = keyIdx >= soldTotal && (keyIdx - soldTotal) < selectedOverlay;
-      const msg = isSel ? `Seat ${keyIdx + 1} of ${total} · selected` : cellsMeta[keyIdx].label;
+      const msg = isSel ? `Posto ${keyIdx + 1} di ${total} · selezionato` : cellsMeta[keyIdx].label;
       showTip(rectEls[keyIdx].getBoundingClientRect(), msg, true);
     };
 
@@ -4065,7 +4067,7 @@ const APP = (() => {
     const totalLeft = DATA.tickets.reduce((a, t) => a + t.left, 0);
 
     main.innerHTML = `
-      <section class="hero-sec" id="hero" data-surface="sodium" data-pager="Hero">
+      <section class="hero-sec" id="hero" data-surface="sodium" data-pager="Inizio">
         <h1 class="visually-hidden">${esc(c.heroH1)}</h1>
         <div class="grid" style="padding-inline:0;">
           <div class="hero-top-address t-lead reveal-text">
@@ -4092,9 +4094,9 @@ const APP = (() => {
         </div>
       </section>
 
-      <section class="sec" id="about" data-surface="sodium" data-pager="About">
+      <section class="sec" id="about" data-surface="sodium" data-pager="Info">
         <div class="grid">
-          <p class="col-1-3 t-micro">(About)</p>
+          <p class="col-1-3 t-micro">(Info)</p>
           <h2 class="col-5-12 t-h2 reveal-text">${esc(c.aboutLead)}</h2>
         </div>
         <div class="grid about-paras">
@@ -4103,52 +4105,52 @@ const APP = (() => {
         </div>
       </section>
 
-      <section class="sec" id="numbers" data-surface="ink" data-pager="Numbers">
-        <h2 class="visually-hidden">Conference numbers and countdown</h2>
+      <section class="sec" id="numbers" data-surface="ink" data-pager="Numeri">
+        <h2 class="visually-hidden">Numeri della conferenza e conto alla rovescia</h2>
         <div class="grid">
-          <p class="col-1-3 t-micro">(In numbers)</p>
+          <p class="col-1-3 t-micro">(In numeri)</p>
         </div>
         <div class="grid stats-grid-row">
           <div class="stats-items" id="stats-items"></div>
-          <p class="visually-hidden">${DATA.days.length} days, ${DATA.meta.rooms} rooms, ${DATA.tracks.length} tracks, ${DATA.speakers.length} speakers, ${DATA.sessions.length} sessions</p>
+          <p class="visually-hidden">${DATA.days.length} giorni, ${DATA.meta.rooms} sale, ${DATA.tracks.length} percorsi, ${DATA.speakers.length} relatori, ${DATA.sessions.length} sessioni</p>
         </div>
         <div class="grid countdown-block">
           <div class="col-full">
-            <p class="t-micro">(Doors open in)</p>
+            <p class="t-micro">(Apertura porte tra)</p>
             <div id="countdown-wrap"></div>
             <p class="visually-hidden" id="countdown-sr" aria-live="off"></p>
           </div>
         </div>
       </section>
 
-      <section class="sec" id="tracks" data-surface="ink" data-pager="Tracks">
+      <section class="sec" id="tracks" data-surface="ink" data-pager="Percorsi">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Tracks)</p>
+          <p class="col-1-3 t-micro">(Percorsi)</p>
           <h2 class="col-5-12 t-h2 t-paper reveal-text">${esc(c.tracksLead)}</h2>
         </div>
         <div class="grid tracks-grid" id="tracks-grid"></div>
       </section>
 
-      <section class="sec" id="days" data-surface="paper" data-pager="Programme">
+      <section class="sec" id="days" data-surface="paper" data-pager="Programma">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Programme)</p>
+          <p class="col-1-3 t-micro">(Programma)</p>
           <h2 class="col-5-12 t-h2 reveal-text">${esc(c.daysLead)}</h2>
         </div>
         <div class="grid days-cols" id="days-cols"></div>
       </section>
 
-      <section class="sec" id="speakers-preview" data-surface="sodium" data-pager="Speakers">
+      <section class="sec" id="speakers-preview" data-surface="sodium" data-pager="Relatori">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Speakers)</p>
+          <p class="col-1-3 t-micro">(Relatori)</p>
           <h2 class="col-5-12 t-h2 reveal-text">${esc(c.speakersLead)}</h2>
           <div class="col-full speakers-preview-grid" id="speakers-preview-grid"></div>
           <div class="col-full speakers-footer-link">
-            <a class="btn-text t-micro u-anim" href="#/speakers">(All speakers and their talks)</a>
+            <a class="btn-text t-micro u-anim" href="#/speakers">(Tutti i relatori e i loro talk)</a>
           </div>
         </div>
       </section>
 
-      <section class="sec" id="poster" data-surface="paper" data-pager="Poster wall">
+      <section class="sec" id="poster" data-surface="paper" data-pager="Poster">
         <div class="grid">
           <div class="poster-head-left t-small">
             ${c.posterLeftHead.map(l => `<div>${esc(l)}</div>`).join("")}
@@ -4160,20 +4162,20 @@ const APP = (() => {
         <div class="grid">
           <figure class="col-full">
             <div class="poster-wall-wrap" id="poster-wall"></div>
-            <figcaption class="poster-caption t-micro">(Press any pattern. They are generated from 40 lines of code; Leo explains how in session <a class="u-anim" href="#/talks/s13">s13</a>, Friday 10.00.)</figcaption>
+            <figcaption class="poster-caption t-micro">(Premi qualsiasi motivo. Sono generati da 40 righe di codice; Leo spiega come nella sessione <a class="u-anim" href="#/talks/s13">s13</a>, venerdì 10.00.)</figcaption>
           </figure>
         </div>
       </section>
 
-      <section class="sec" id="passes" data-surface="sodium" data-pager="Passes">
+      <section class="sec" id="passes" data-surface="sodium" data-pager="Pass">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Passes)</p>
-          <h2 class="col-5-12 t-h2 reveal-text">${totalSold} of ${DATA.meta.capacity} passes are gone.</h2>
+          <p class="col-1-3 t-micro">(Pass)</p>
+          <h2 class="col-5-12 t-h2 reveal-text">${totalSold} pass su ${DATA.meta.capacity} sono già stati presi.</h2>
           <div class="col-full" id="home-capacity-wrap"></div>
-          <p class="visually-hidden">${totalSold} of ${DATA.meta.capacity} passes sold. ${totalLeft} left: ${DATA.tickets.map(t => `${t.left} ${t.name.toLowerCase().replace(" pass", "")}`).join(", ")}.</p>
+          <p class="visually-hidden">${totalSold} di ${DATA.meta.capacity} pass venduti. ${totalLeft} rimasti: ${DATA.tickets.map(t => `${t.left} ${t.name.toLowerCase()}`).join(", ")}.</p>
           <div class="col-full passes-cta-row">
-            <a class="btn-primary t-small" href="#/tickets"><span>Get a pass</span></a>
-            <button type="button" class="btn-text t-small u-anim" id="home-read-faq">(Read the FAQ)</button>
+            <a class="btn-primary t-small" href="#/tickets"><span>Acquista un pass</span></a>
+            <button type="button" class="btn-text t-small u-anim" id="home-read-faq">(Leggi le FAQ)</button>
           </div>
         </div>
       </section>
@@ -4556,11 +4558,11 @@ const APP = (() => {
   function initStatsAndCountdown() {
     const statsWrap = document.getElementById("stats-items");
     const statsData = [
-      { val: DATA.days.length, label: "days" },
-      { val: DATA.meta.rooms, label: "rooms" },
-      { val: DATA.tracks.length, label: "tracks" },
-      { val: DATA.speakers.length, label: "speakers" },
-      { val: DATA.sessions.length, label: "sessions" }
+      { val: DATA.days.length, label: "giorni" },
+      { val: DATA.meta.rooms, label: "sale" },
+      { val: DATA.tracks.length, label: "percorsi" },
+      { val: DATA.speakers.length, label: "relatori" },
+      { val: DATA.sessions.length, label: "sessioni" }
     ];
 
     statsWrap.innerHTML = statsData.map((s, idx) => `
@@ -4627,10 +4629,10 @@ const APP = (() => {
       const s = totalSec % 60;
       const ch = cdCellH();
       const parts = [
-        { val: String(d).padStart(3, "0"), label: "days", sep: ":" },
-        { val: String(h).padStart(2, "0"), label: "hours", sep: window.innerWidth < 768 ? "" : ":" },
-        { val: String(m).padStart(2, "0"), label: "minutes", sep: ":" },
-        { val: String(s).padStart(2, "0"), label: "seconds", sep: "" }
+        { val: String(d).padStart(3, "0"), label: "giorni", sep: ":" },
+        { val: String(h).padStart(2, "0"), label: "ore", sep: window.innerWidth < 768 ? "" : ":" },
+        { val: String(m).padStart(2, "0"), label: "minuti", sep: ":" },
+        { val: String(s).padStart(2, "0"), label: "secondi", sep: "" }
       ];
 
       if (window.innerWidth < 768) {
@@ -4666,7 +4668,7 @@ const APP = (() => {
         `;
       }
 
-      const minText = `${d} days, ${h} hours, ${m} minutes until doors open`;
+      const minText = `${d} giorni, ${h} ore, ${m} minuti all'apertura delle porte`;
       if (minText !== lastMinuteText) {
         lastMinuteText = minText;
         srEl.textContent = minText;
@@ -4748,7 +4750,7 @@ const APP = (() => {
 
     grid.innerHTML = DATA.tracks.map(t => {
       const count = sessionsByTrack(t.id).length;
-      const aria = `${t.label} track: ${count} sessions. Open schedule filtered by ${t.label}.`;
+      const aria = `Percorso ${t.label}: ${count} sessioni. Apri il programma filtrato per ${t.label}.`;
       const style = PANEL_STYLES[t.id];
       return `
         <div class="track-fig">
@@ -4760,7 +4762,7 @@ const APP = (() => {
                 <p class="t-small track-card-desc">${esc(t.desc)}</p>
               </div>
               <div class="track-card-foot">
-                <span class="t-micro">${count} sessions</span>
+                <span class="t-micro">${count} sessioni</span>
                 <svg class="track-card-arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                   <path d="M2 12L12 2M12 2H4M12 2V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
                 </svg>
@@ -4856,7 +4858,7 @@ const APP = (() => {
         <div class="day-col">
           ${svgBitmapText(day.num, 8, DATA.tokens.ink, { className: "day-num-svg", ariaHidden: true, bold: true })}
           <h3 class="t-lead">${esc(day.label.split(" ")[0])} — ${esc(day.theme)}</h3>
-          <p class="t-micro day-doors">Doors ${esc(day.doors)}</p>
+          <p class="t-micro day-doors">Porte ${esc(day.doors)}</p>
           <div class="day-session-list">
             ${daySessions.map(s => {
               const tr = trackById(s.track);
@@ -4874,7 +4876,7 @@ const APP = (() => {
             }).join("")}
           </div>
           <div class="day-col-footer">
-            <button type="button" class="btn-text t-micro u-anim" data-fullday="${esc(day.id)}">(Full day)</button>
+            <button type="button" class="btn-text t-micro u-anim" data-fullday="${esc(day.id)}">(Giornata intera)</button>
           </div>
         </div>
       `;
@@ -4898,7 +4900,7 @@ const APP = (() => {
       return `
         <figure class="speaker-card">
           <a class="speaker-card-link" href="#/speakers/${esc(sp.id)}">
-            <canvas class="portrait-canvas" data-spid="${esc(sp.id)}" role="img" aria-label="Pixel portrait of ${esc(sp.name)}"></canvas>
+            <canvas class="portrait-canvas" data-spid="${esc(sp.id)}" role="img" aria-label="Ritratto pixel di ${esc(sp.name)}"></canvas>
             <figcaption class="speaker-card-figcap">
               <h3 class="t-lead speaker-card-name">${esc(sp.name)}</h3>
               <p class="t-micro speaker-card-role">${esc(sp.role)}</p>
@@ -4921,44 +4923,44 @@ const APP = (() => {
     const CHIPS_LEFT = {
       tl: [
         { text: "RASTER/27 · ROTTERDAM", indent: 0 },
-        { text: "Three days · 18 sessions", indent: 1 },
-        { text: "Keynotes, talks & 120-seat", indent: 0 },
-        { text: "hands-on studio workshops", indent: 2 },
-        { text: "Live captions in Hall A", indent: 1 }
+        { text: "Tre giorni · 18 sessioni", indent: 1 },
+        { text: "Keynote, talk e workshop", indent: 0 },
+        { text: "pratici da 120 posti in studio", indent: 2 },
+        { text: "Sottotitoli dal vivo in Hall A", indent: 1 }
       ],
       mr: [
-        { text: "WED 15 – FRI 17 SEPT 2027", indent: 1 },
-        { text: "Doors 09.00 · Talks 10.00–16.30", indent: 0 },
-        { text: "Night Grid rooftop social", indent: 2 },
-        { text: "Wednesday 18.00–21.00 CEST", indent: 1 }
+        { text: "MER 15 – VEN 17 SETT 2027", indent: 1 },
+        { text: "Porte 09.00 · Talk 10.00–16.30", indent: 0 },
+        { text: "Night Grid in terrazza", indent: 2 },
+        { text: "Mercoledì 18.00–21.00 CEST", indent: 1 }
       ],
       bl: [
         { text: "Dock Hall · Big & Small Grid", indent: 1 },
         { text: "Kanaalkade 29, 3029 AK", indent: 0 },
-        { text: "Step-free · Hearing loop", indent: 2 },
-        { text: "12-seat Quiet Room on L1", indent: 1 }
+        { text: "Senza barriere · Induzione", indent: 2 },
+        { text: "Sala silenziosa P1, 12 posti", indent: 1 }
       ]
     };
 
     const CHIPS_RIGHT = {
       tl: [
-        { text: "FOUR TRACKS · TEN SPEAKERS", indent: 0 },
-        { text: "Render: light, dithering, display", indent: 1 },
-        { text: "Interface: 5×7 type & contrast", indent: 0 },
-        { text: "Craft: rules, archives & care", indent: 2 },
-        { text: "Systems: 8.3ms frame budgets", indent: 1 }
+        { text: "4 PERCORSI · 10 RELATORI", indent: 0 },
+        { text: "Render: luce, dithering, display", indent: 1 },
+        { text: "Interfaccia: 5×7 e contrasto", indent: 0 },
+        { text: "Artigianato: regole e archivi", indent: 2 },
+        { text: "Sistemi: budget di 8,3 ms", indent: 1 }
       ],
       mr: [
-        { text: "SESSION S13 · FRI 10.00", indent: 1 },
-        { text: "40-line generative pixel weaves", indent: 0 },
-        { text: "Press any tile to cycle palette", indent: 2 },
-        { text: "Badge swap Thu 17.00 · Foyer", indent: 1 }
+        { text: "SESSIONE S13 · VEN 10.00", indent: 1 },
+        { text: "Trame pixel in 40 righe", indent: 0 },
+        { text: "Premi una tessera per i colori", indent: 2 },
+        { text: "Scambio badge gio 17.00 · Foyer", indent: 1 }
       ],
       bl: [
-        { text: "640 CAP · 152 PASSES LEFT", indent: 1 },
-        { text: "Three-day, single-day &", indent: 0 },
-        { text: "community passes · Lunch incl.", indent: 2 },
-        { text: "Recorded talks within 14 days", indent: 1 }
+        { text: "640 POSTI · 152 DISPONIBILI", indent: 1 },
+        { text: "Pass tre giorni, giornalieri", indent: 0 },
+        { text: "e community · Pranzo incluso", indent: 2 },
+        { text: "Registrazioni entro 14 giorni", indent: 1 }
       ]
     };
 
@@ -4978,15 +4980,15 @@ const APP = (() => {
 
     wall.innerHTML = `
       <div class="poster-stack poster-stack-left" id="poster-left">
-        <button type="button" class="poster-mod" id="mod-m1" aria-label="Shuffle pattern: Plus weave"></button>
-        <button type="button" class="poster-mod" id="mod-m3" aria-label="Shuffle pattern: Basket weave"></button>
-        <button type="button" class="poster-mod" id="mod-m4" aria-label="Shuffle pattern: Tartan weave"></button>
+        <button type="button" class="poster-mod" id="mod-m1" aria-label="Cambia motivo: trama a croci"></button>
+        <button type="button" class="poster-mod" id="mod-m3" aria-label="Cambia motivo: trama a cestino"></button>
+        <button type="button" class="poster-mod" id="mod-m4" aria-label="Cambia motivo: trama tartan"></button>
         ${chipsHTML(CHIPS_LEFT)}
       </div>
       <div class="poster-stack poster-stack-right" id="poster-right">
-        <button type="button" class="poster-mod" id="mod-m6" aria-label="Shuffle pattern: Tartan weave top"></button>
-        <button type="button" class="poster-mod" id="mod-m2" aria-label="Shuffle pattern: Cross weave"></button>
-        <button type="button" class="poster-mod" id="mod-m5" aria-label="Shuffle pattern: Basket weave side"></button>
+        <button type="button" class="poster-mod" id="mod-m6" aria-label="Cambia motivo: trama tartan superiore"></button>
+        <button type="button" class="poster-mod" id="mod-m2" aria-label="Cambia motivo: trama incrociata"></button>
+        <button type="button" class="poster-mod" id="mod-m5" aria-label="Cambia motivo: trama a cestino laterale"></button>
         ${chipsHTML(CHIPS_RIGHT)}
       </div>
     `;
@@ -5111,11 +5113,11 @@ const APP = (() => {
 
   // Route 2: Schedule (#/schedule)
   function renderSchedule(main) {
-    document.title = "Schedule" + DATA.copy.siteTitleSuffix;
+    document.title = "Programma" + DATA.copy.siteTitleSuffix;
     main.innerHTML = `
-      <section class="sub-sec" data-surface="paper" data-pager="Schedule">
+      <section class="sub-sec" data-surface="paper" data-pager="Programma">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Schedule)</p>
+          <p class="col-1-3 t-micro">(Programma)</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.scheduleTitle)}</h1>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.scheduleLead)}</p>
@@ -5124,7 +5126,7 @@ const APP = (() => {
         <div class="schedule-controls" id="sched-controls">
           <div class="grid">
             <div class="col-full schedule-controls-inner">
-              <div class="day-tabs" role="tablist" aria-label="Conference days" id="sched-day-tabs">
+              <div class="day-tabs" role="tablist" aria-label="Giorni della conferenza" id="sched-day-tabs">
                 ${DATA.days.map(d => `
                   <button type="button" class="day-tab t-small" role="tab" id="tab-${esc(d.id)}" aria-selected="${state.filters.day === d.id ? "true" : "false"}" tabindex="${state.filters.day === d.id ? "0" : "-1"}" data-day="${esc(d.id)}">${esc(d.shortLabel)}</button>
                 `).join("")}
@@ -5138,12 +5140,12 @@ const APP = (() => {
                   </button>`;
                 }).join("")}
               </div>
-              <button type="button" class="chip-toggle t-small" id="sched-agenda-btn" aria-pressed="${state.filters.agendaOnly ? "true" : "false"}">(My agenda only)</button>
-              <div class="seg-group" role="group" aria-label="Schedule view">
+              <button type="button" class="chip-toggle t-small" id="sched-agenda-btn" aria-pressed="${state.filters.agendaOnly ? "true" : "false"}">(Solo la mia agenda)</button>
+              <div class="seg-group" role="group" aria-label="Vista programma">
                 <button type="button" class="chip-toggle t-small" id="view-timeline-btn" aria-pressed="${state.filters.view === "timeline" ? "true" : "false"}">(Timeline)</button>
-                <button type="button" class="chip-toggle t-small" id="view-table-btn" aria-pressed="${state.filters.view === "table" ? "true" : "false"}">(Table)</button>
+                <button type="button" class="chip-toggle t-small" id="view-table-btn" aria-pressed="${state.filters.view === "table" ? "true" : "false"}">(Tabella)</button>
               </div>
-              <button type="button" class="btn-text t-micro u-anim" id="sched-ics-btn">(Download .ics)</button>
+              <button type="button" class="btn-text t-micro u-anim" id="sched-ics-btn">(Scarica .ics)</button>
             </div>
           </div>
         </div>
@@ -5191,7 +5193,7 @@ const APP = (() => {
       const dayObj = dayById(state.filters.day);
       const { dayAll, filtered } = getFilteredSessions();
       const breaks = DATA.breaks.filter(b => b.day === state.filters.day);
-      countEl.textContent = `${filtered.length} of ${dayAll.length} sessions shown`;
+      countEl.textContent = `${filtered.length} di ${dayAll.length} sessioni visualizzate`;
 
       if (filtered.length === 0) {
         const emptyIcon = (() => {
@@ -5203,13 +5205,13 @@ const APP = (() => {
           return `<svg width="45" height="45" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`;
         })();
         const msg = state.filters.agendaOnly && state.agenda.length === 0
-          ? "Your agenda is empty. Press + on any session to add it."
-          : "Nothing on this day with these filters.";
+          ? "La tua agenda è vuota. Premi + su una sessione per aggiungerla."
+          : "Nessuna sessione in questo giorno con i filtri attivi.";
         bodyEl.innerHTML = `
           <div class="schedule-empty">
             ${emptyIcon}
             <p class="t-lead">${esc(msg)}</p>
-            <button type="button" class="btn-text t-small u-anim" id="sched-clear-btn">(Clear filters)</button>
+            <button type="button" class="btn-text t-small u-anim" id="sched-clear-btn">(Azzera filtri)</button>
           </div>
         `;
         document.getElementById("sched-clear-btn").addEventListener("click", () => {
@@ -5231,15 +5233,15 @@ const APP = (() => {
 
         bodyEl.innerHTML = `
           <table class="data-table responsive-table">
-            <caption class="t-micro">${esc(dayObj.fullLabel)}, ${items.length} items</caption>
+            <caption class="t-micro">${esc(dayObj.fullLabel)}, ${items.length} elementi</caption>
             <thead>
               <tr>
-                <th class="t-micro">Time</th>
-                <th class="t-micro">Room</th>
-                <th class="t-micro">Type</th>
-                <th class="t-micro">Title</th>
-                <th class="t-micro">Speakers</th>
-                <th class="t-micro">Track</th>
+                <th class="t-micro">Orario</th>
+                <th class="t-micro">Sala</th>
+                <th class="t-micro">Tipo</th>
+                <th class="t-micro">Titolo</th>
+                <th class="t-micro">Relatori</th>
+                <th class="t-micro">Percorso</th>
                 <th class="t-micro">Agenda</th>
               </tr>
             </thead>
@@ -5249,12 +5251,12 @@ const APP = (() => {
                   const b = it.rec;
                   const r = roomById(b.room);
                   return `<tr>
-                    <td data-label="Time" class="t-small tnum">${fmtTime(b.start)}–${fmtTime(b.end)}</td>
-                    <td data-label="Room" class="t-small">${esc(r.name)}</td>
-                    <td data-label="Type" class="t-small">Break</td>
-                    <td data-label="Title" class="t-small">${esc(b.title)}</td>
-                    <td data-label="Speakers" class="t-small">—</td>
-                    <td data-label="Track" class="t-small">—</td>
+                    <td data-label="Orario" class="t-small tnum">${fmtTime(b.start)}–${fmtTime(b.end)}</td>
+                    <td data-label="Sala" class="t-small">${esc(r.name)}</td>
+                    <td data-label="Tipo" class="t-small">Pausa</td>
+                    <td data-label="Titolo" class="t-small">${esc(b.title)}</td>
+                    <td data-label="Relatori" class="t-small">—</td>
+                    <td data-label="Percorso" class="t-small">—</td>
                     <td data-label="Agenda" class="t-small">—</td>
                   </tr>`;
                 }
@@ -5265,14 +5267,14 @@ const APP = (() => {
                 const clash = hasClash(s);
                 const spks = s.speakers.map(id => `<a class="u-anim" href="#/speakers/${esc(id)}">${esc(speakerById(id).name)}</a>`).join(", ");
                 return `<tr>
-                  <td data-label="Time" class="t-small tnum">${fmtTime(s.start)}–${fmtTime(s.end)}</td>
-                  <td data-label="Room" class="t-small">${esc(r.name)}</td>
-                  <td data-label="Type" class="t-small">${esc(s.type)}</td>
-                  <td data-label="Title" class="t-small fw-600"><a class="u-anim" href="#/talks/${esc(s.id)}">${esc(s.title)}</a>${clash ? ` <span class="clash-chip t-micro">Clash</span>` : ""}</td>
-                  <td data-label="Speakers" class="t-small">${spks}</td>
-                  <td data-label="Track" class="t-small"><span class="track-chip track-chip-${esc(s.track)}">${esc(tr.label)}</span></td>
+                  <td data-label="Orario" class="t-small tnum">${fmtTime(s.start)}–${fmtTime(s.end)}</td>
+                  <td data-label="Sala" class="t-small">${esc(r.name)}</td>
+                  <td data-label="Tipo" class="t-small">${esc(s.type)}</td>
+                  <td data-label="Titolo" class="t-small fw-600"><a class="u-anim" href="#/talks/${esc(s.id)}">${esc(s.title)}</a>${clash ? ` <span class="clash-chip t-micro">Conflitto</span>` : ""}</td>
+                  <td data-label="Relatori" class="t-small">${spks}</td>
+                  <td data-label="Percorso" class="t-small"><span class="track-chip track-chip-${esc(s.track)}">${esc(tr.label)}</span></td>
                   <td data-label="Agenda" class="t-small">
-                    <button type="button" class="tl-agenda-btn" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}" aria-label="${added ? "Remove" : "Add"} ${esc(s.title)} ${added ? "from" : "to"} my agenda">${svgPixelIcon(added ? "check" : "plus", 14)}</button>
+                    <button type="button" class="tl-agenda-btn" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}" aria-label="${added ? "Rimuovi" : "Aggiungi"} ${esc(s.title)} ${added ? "dalla" : "alla"} mia agenda">${svgPixelIcon(added ? "check" : "plus", 14)}</button>
                   </td>
                 </tr>`;
               }).join("")}
@@ -5305,9 +5307,9 @@ const APP = (() => {
                   <div class="t-micro tnum">${fmtTime(s.start)}–${fmtTime(s.end)} · ${esc(s.type)} · ${esc(r.name)}</div>
                   <h2 class="t-small fw-600" style="margin-top:4px;">${esc(s.title)}</h2>
                   <div class="t-micro" style="margin-top:4px;">${esc(spks)}</div>
-                  ${clash ? `<div style="margin-top:6px;"><span class="clash-chip t-micro">Clash</span></div>` : ""}
+                  ${clash ? `<div style="margin-top:6px;"><span class="clash-chip t-micro">Conflitto</span></div>` : ""}
                 </div>
-                <button type="button" class="tl-agenda-btn" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}" aria-label="${added ? "Remove" : "Add"} ${esc(s.title)} ${added ? "from" : "to"} my agenda">${svgPixelIcon(added ? "check" : "plus", 14)}</button>
+                <button type="button" class="tl-agenda-btn" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}" aria-label="${added ? "Rimuovi" : "Aggiungi"} ${esc(s.title)} ${added ? "dalla" : "alla"} mia agenda">${svgPixelIcon(added ? "check" : "plus", 14)}</button>
               </div>
             </article>`;
           }).join("")}
@@ -5344,15 +5346,15 @@ const APP = (() => {
                 <h2 class="t-small fw-600" style="margin-top:2px;">${esc(s.title)}</h2>
                 <div class="t-micro" style="margin-top:2px;">${esc(spks)}</div>
               </div>
-              <button type="button" class="tl-agenda-btn" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}" aria-label="${added ? "Remove" : "Add"} ${esc(s.title)} ${added ? "from" : "to"} my agenda">${svgPixelIcon(added ? "check" : "plus", 14)}</button>
+              <button type="button" class="tl-agenda-btn" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}" aria-label="${added ? "Rimuovi" : "Aggiungi"} ${esc(s.title)} ${added ? "dalla" : "alla"} mia agenda">${svgPixelIcon(added ? "check" : "plus", 14)}</button>
             </div>
-            ${clash ? `<div><span class="clash-chip t-micro">Clash</span></div>` : ""}
+            ${clash ? `<div><span class="clash-chip t-micro">Conflitto</span></div>` : ""}
           </article>`;
         }).join("");
 
         bodyEl.innerHTML = `
           <div class="timeline-grid">
-            <div class="tl-room-head t-micro" style="grid-column:1;">Time</div>
+            <div class="tl-room-head t-micro" style="grid-column:1;">Ora</div>
             <div class="tl-room-head t-micro" style="grid-column:2;">Hall A — Big Grid</div>
             <div class="tl-room-head t-micro" style="grid-column:3;">Studio B — Small Grid</div>
             ${hourMarks}
@@ -5490,11 +5492,11 @@ const APP = (() => {
 
   // Route 3: Speakers Index (#/speakers)
   function renderSpeakers(main) {
-    document.title = "Speakers" + DATA.copy.siteTitleSuffix;
+    document.title = "Relatori" + DATA.copy.siteTitleSuffix;
     main.innerHTML = `
-      <section class="sub-sec" data-surface="sodium" data-pager="Speakers">
+      <section class="sub-sec" data-surface="sodium" data-pager="Relatori">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Speakers)</p>
+          <p class="col-1-3 t-micro">(Relatori)</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.speakersTitle)}</h1>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.speakersLeadPage)}</p>
@@ -5508,9 +5510,9 @@ const APP = (() => {
                   </button>`;
                 }).join("")}
               </div>
-              <div class="seg-group" role="group" aria-label="Sort speakers">
+              <div class="seg-group" role="group" aria-label="Ordina relatori">
                 <button type="button" class="chip-toggle t-small" id="spk-sort-az" aria-pressed="${state.speakersFilter.sort === "az" ? "true" : "false"}">(A–Z)</button>
-                <button type="button" class="chip-toggle t-small" id="spk-sort-day" aria-pressed="${state.speakersFilter.sort === "day" ? "true" : "false"}">(By day)</button>
+                <button type="button" class="chip-toggle t-small" id="spk-sort-day" aria-pressed="${state.speakersFilter.sort === "day" ? "true" : "false"}">(Per giorno)</button>
               </div>
             </div>
           </div>
@@ -5545,7 +5547,7 @@ const APP = (() => {
       }
 
       if (list.length === 0) {
-        gridWrap.innerHTML = `<p class="t-lead" style="margin-top:48px;">No speakers in this track.</p>`;
+        gridWrap.innerHTML = `<p class="t-lead" style="margin-top:48px;">Nessun relatore in questo percorso.</p>`;
         return;
       }
 
@@ -5556,7 +5558,7 @@ const APP = (() => {
             const sess = sessionsBySpeaker(sp.id);
             return `<figure class="speaker-card" data-spcard="${esc(sp.id)}">
               <a class="speaker-card-link" href="#/speakers/${esc(sp.id)}">
-                <canvas class="portrait-canvas" data-spid="${esc(sp.id)}" role="img" aria-label="Pixel portrait of ${esc(sp.name)}"></canvas>
+                <canvas class="portrait-canvas" data-spid="${esc(sp.id)}" role="img" aria-label="Ritratto pixel di ${esc(sp.name)}"></canvas>
               </a>
               <figcaption class="speaker-card-figcap">
                 <h2 class="t-lead speaker-card-name"><a class="u-anim" href="#/speakers/${esc(sp.id)}">${esc(sp.name)}</a></h2>
@@ -5637,25 +5639,25 @@ const APP = (() => {
         <div class="grid">
           <div class="col-1-5">
             <figure>
-              <canvas class="portrait-canvas" id="detail-portrait" role="img" aria-label="Pixel portrait of ${esc(sp.name)}"></canvas>
+              <canvas class="portrait-canvas" id="detail-portrait" role="img" aria-label="Ritratto pixel di ${esc(sp.name)}"></canvas>
               <div class="scrubber-wrap">
                 <div class="scrubber-head">
-                  <label class="t-micro" for="res-scrubber">Resolution</label>
+                  <label class="t-micro" for="res-scrubber">Risoluzione</label>
                   <output class="t-micro tnum" id="res-output" for="res-scrubber">32 × 32</output>
                 </div>
                 <input class="scrubber-input" type="range" id="res-scrubber" min="0" max="3" step="1" value="3" aria-valuetext="32 × 32">
               </div>
-              <figcaption class="t-micro" style="margin-top:8px;">(Portrait: generated image reduced to a 32 × 32 grid of 4 colours.)</figcaption>
+              <figcaption class="t-micro" style="margin-top:8px;">(Ritratto: immagine generata ridotta a una griglia 32 × 32 di 4 colori.)</figcaption>
             </figure>
           </div>
           <div class="col-7-12">
-            <p class="t-micro">(Speaker ${String(idx + 1).padStart(2, "0")}/${String(DATA.speakers.length).padStart(2, "0")})</p>
+            <p class="t-micro">(Relatore ${String(idx + 1).padStart(2, "0")}/${String(DATA.speakers.length).padStart(2, "0")})</p>
             <h1 class="t-h1" tabindex="-1" style="margin-top:8px;">${esc(sp.name)}</h1>
             <p class="t-lead" style="margin-top:16px;">${esc(sp.role)}</p>
             <p class="t-small" style="margin-top:8px;">${esc(sp.org)}, ${esc(sp.city)} · <span class="track-chip track-chip-${esc(sp.track)}">${esc(tr.label)}</span></p>
             <p class="t-body" style="margin-top:24px;">${esc(sp.bio)}</p>
 
-            <h2 class="t-micro" style="margin-top:48px;">Sessions</h2>
+            <h2 class="t-micro" style="margin-top:48px;">Sessioni</h2>
             <div class="speaker-sessions-list" id="sp-sessions-list">
               ${spSessions.map(s => {
                 const d = dayById(s.day);
@@ -5667,7 +5669,7 @@ const APP = (() => {
                       <p class="t-micro tnum">${esc(d.label)} · ${fmtTime(s.start)}–${fmtTime(s.end)} · ${esc(r.name)} · ${esc(s.type)}</p>
                       <h3 class="t-small fw-600" style="margin-top:4px;"><a class="u-anim" href="#/talks/${esc(s.id)}">${esc(s.title)}</a></h3>
                     </div>
-                    <button type="button" class="chip-toggle t-micro" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}">${added ? "(In agenda)" : "(Add to agenda)"}</button>
+                    <button type="button" class="chip-toggle t-micro" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}">${added ? "(In agenda)" : "(Aggiungi in agenda)"}</button>
                   </div>
                   <p class="t-body">${esc(s.abstract)}</p>
                 </div>`;
@@ -5675,8 +5677,8 @@ const APP = (() => {
             </div>
 
             <div class="speaker-prev-next">
-              <a class="btn-text t-small u-anim" href="#/speakers/${esc(prevSp.id)}">(Previous: ${esc(prevSp.name)})</a>
-              <a class="btn-text t-small u-anim" href="#/speakers/${esc(nextSp.id)}">(Next: ${esc(nextSp.name)})</a>
+              <a class="btn-text t-small u-anim" href="#/speakers/${esc(prevSp.id)}">(Precedente: ${esc(prevSp.name)})</a>
+              <a class="btn-text t-small u-anim" href="#/speakers/${esc(nextSp.id)}">(Successivo: ${esc(nextSp.name)})</a>
             </div>
           </div>
         </div>
@@ -5700,21 +5702,21 @@ const APP = (() => {
       toggleAgenda(btn.dataset.ag);
       const added = state.agenda.includes(btn.dataset.ag);
       btn.setAttribute("aria-pressed", added ? "true" : "false");
-      btn.textContent = added ? "(In agenda)" : "(Add to agenda)";
+      btn.textContent = added ? "(In agenda)" : "(Aggiungi in agenda)";
     });
   }
 
   // Route 5: Talks Index (#/talks and #/talks/<id>)
   function renderTalks(main, sessionId) {
-    document.title = "Talks" + DATA.copy.siteTitleSuffix;
+    document.title = "Talk" + DATA.copy.siteTitleSuffix;
     if (sessionId && sessionById(sessionId)) {
       state.talksFilter.openId = sessionId;
     }
 
     main.innerHTML = `
-      <section class="sub-sec" data-surface="paper" data-pager="Talks">
+      <section class="sub-sec" data-surface="paper" data-pager="Talk">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Talks)</p>
+          <p class="col-1-3 t-micro">(Talk)</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.talksTitle)}</h1>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.talksLead)}</p>
@@ -5722,8 +5724,8 @@ const APP = (() => {
           <div class="col-full talks-controls">
             <div class="talks-search-row">
               <div class="field-group">
-                <label class="t-micro" for="talks-search">Search sessions</label>
-                <input class="text-input" type="search" id="talks-search" placeholder="Try: dithering" value="${esc(state.talksFilter.query)}">
+                <label class="t-micro" for="talks-search">Cerca sessioni</label>
+                <input class="text-input" type="search" id="talks-search" placeholder="Es.: dithering" value="${esc(state.talksFilter.query)}">
               </div>
               <div class="track-toggles-wrap" id="talks-type-toggles">
                 ${["Talk", "Keynote", "Workshop", "Panel"].map(tp => {
@@ -5810,13 +5812,13 @@ const APP = (() => {
         return (da - db) * dir;
       });
 
-      countEl.textContent = `${list.length} of ${DATA.sessions.length} sessions`;
+      countEl.textContent = `${list.length} di ${DATA.sessions.length} sessioni`;
 
       if (list.length === 0) {
         wrapEl.innerHTML = `
           <div class="schedule-empty">
-            <p class="t-lead">No session matches “${esc(state.talksFilter.query)}”.</p>
-            <button type="button" class="btn-text t-small u-anim" id="talks-clear-btn">(Clear search)</button>
+            <p class="t-lead">Nessuna sessione corrisponde a “${esc(state.talksFilter.query)}”.</p>
+            <button type="button" class="btn-text t-small u-anim" id="talks-clear-btn">(Azzera ricerca)</button>
           </div>
         `;
         document.getElementById("talks-clear-btn").addEventListener("click", () => {
@@ -5831,7 +5833,7 @@ const APP = (() => {
         return;
       }
 
-      const sortCap = col === "id" ? "number" : col === "title" ? "title" : "day and time";
+      const sortCap = col === "id" ? "numero" : col === "title" ? "titolo" : "giorno e ora";
       const triSvg = activeCol => {
         if (state.talksFilter.sortCol !== activeCol) return "";
         const icon = state.talksFilter.sortDir === "asc" ? "tri-up" : "tri-down";
@@ -5845,16 +5847,16 @@ const APP = (() => {
 
       wrapEl.innerHTML = `
         <table class="data-table responsive-table talks-table">
-          <caption class="t-micro">Sessions, sorted by ${sortCap}</caption>
+          <caption class="t-micro">Sessioni, ordinate per ${sortCap}</caption>
           <thead>
             <tr>
               <th class="t-micro" aria-sort="${ariaSort("id")}"><button type="button" class="sort-btn t-micro" data-sort="id">№ ${triSvg("id")}</button></th>
-              <th class="t-micro" aria-sort="${ariaSort("title")}"><button type="button" class="sort-btn t-micro" data-sort="title">Title ${triSvg("title")}</button></th>
-              <th class="t-micro col-speakers">Speakers</th>
-              <th class="t-micro">Track</th>
-              <th class="t-micro">Type</th>
-              <th class="t-micro" aria-sort="${ariaSort("day")}"><button type="button" class="sort-btn t-micro" data-sort="day">Day / Time ${triSvg("day")}</button></th>
-              <th class="t-micro">Room</th>
+              <th class="t-micro" aria-sort="${ariaSort("title")}"><button type="button" class="sort-btn t-micro" data-sort="title">Titolo ${triSvg("title")}</button></th>
+              <th class="t-micro col-speakers">Relatori</th>
+              <th class="t-micro">Percorso</th>
+              <th class="t-micro">Tipo</th>
+              <th class="t-micro" aria-sort="${ariaSort("day")}"><button type="button" class="sort-btn t-micro" data-sort="day">Giorno / Ora ${triSvg("day")}</button></th>
+              <th class="t-micro">Sala</th>
             </tr>
           </thead>
           <tbody>
@@ -5868,22 +5870,22 @@ const APP = (() => {
               return `
                 <tr class="talk-row" id="talk-row-${esc(s.id)}" data-track="${esc(s.track)}">
                   <td data-label="№" class="t-small tnum">${esc(s.id)}</td>
-                  <td data-label="Title" class="t-small fw-600">
+                  <td data-label="Titolo" class="t-small fw-600">
                     <button type="button" class="btn-text t-small fw-600 u-anim" data-disc="${esc(s.id)}" aria-expanded="${isOpen ? "true" : "false"}" aria-controls="expand-${esc(s.id)}">${highlightText(s.title, state.talksFilter.query)}</button>
                   </td>
-                  <td data-label="Speakers" class="t-small col-speakers">${spks}</td>
-                  <td data-label="Track" class="t-small"><span class="track-chip track-chip-${esc(s.track)}">${esc(tr.label)}</span></td>
-                  <td data-label="Type" class="t-small">${esc(s.type)}</td>
-                  <td data-label="Day / Time" class="t-small tnum">${esc(d.shortLabel)} · ${fmtTime(s.start)}–${fmtTime(s.end)}</td>
-                  <td data-label="Room" class="t-small">${esc(r.name)}</td>
+                  <td data-label="Relatori" class="t-small col-speakers">${spks}</td>
+                  <td data-label="Percorso" class="t-small"><span class="track-chip track-chip-${esc(s.track)}">${esc(tr.label)}</span></td>
+                  <td data-label="Tipo" class="t-small">${esc(s.type)}</td>
+                  <td data-label="Giorno / Ora" class="t-small tnum">${esc(d.shortLabel)} · ${fmtTime(s.start)}–${fmtTime(s.end)}</td>
+                  <td data-label="Sala" class="t-small">${esc(r.name)}</td>
                 </tr>
                 ${isOpen ? `
                   <tr class="talk-expand-row" id="expand-${esc(s.id)}">
                     <td colspan="7">
                       <p class="t-body">${highlightText(s.abstract, state.talksFilter.query)}</p>
                       <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;">
-                        <span class="t-micro">Speakers: ${spks}</span>
-                        <button type="button" class="chip-toggle t-micro" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}">${added ? "(In agenda)" : "(Add to agenda)"}</button>
+                        <span class="t-micro">Relatori: ${spks}</span>
+                        <button type="button" class="chip-toggle t-micro" data-ag="${esc(s.id)}" aria-pressed="${added ? "true" : "false"}">${added ? "(In agenda)" : "(Aggiungi in agenda)"}</button>
                       </div>
                     </td>
                   </tr>
@@ -5967,11 +5969,11 @@ const APP = (() => {
 
   // Route 6: Venue (#/venue)
   function renderVenue(main) {
-    document.title = "Venue" + DATA.copy.siteTitleSuffix;
+    document.title = "Sede" + DATA.copy.siteTitleSuffix;
     main.innerHTML = `
-      <section class="sub-sec" data-surface="sodium" data-pager="Venue">
+      <section class="sub-sec" data-surface="sodium" data-pager="Sede">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Venue)</p>
+          <p class="col-1-3 t-micro">(Sede)</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.venueTitle)}</h1>
             <p class="t-lead" style="margin-top:16px;">${esc(DATA.copy.venueLead)}</p>
@@ -5980,20 +5982,23 @@ const APP = (() => {
 
         <div class="grid venue-grid">
           <figure class="col-1-8">
-            <svg class="venue-svg" id="venue-plan-svg" viewBox="0 0 40 24" shape-rendering="crispEdges" role="img" aria-label="Floor plan of Dock Hall" aria-describedby="venue-plan-alt"></svg>
-            <figcaption class="t-micro" style="margin-top:8px;">(Fig. 2 — Dock Hall schematic plan. Select a room to inspect access and seats.)</figcaption>
+            <svg class="venue-svg" id="venue-plan-svg" viewBox="0 0 40 24" shape-rendering="crispEdges" role="img" aria-label="Piantina di Dock Hall" aria-describedby="venue-plan-alt"></svg>
+            <figcaption class="t-micro" style="margin-top:8px;">(Fig. 2 — Piantina schematica di Dock Hall. Seleziona una sala per vederne accessibilità e capienza.)</figcaption>
             <ul class="visually-hidden" id="venue-plan-alt">
-              ${DATA.rooms.map(r => `<li>${esc(r.name)}: level ${r.level}, ${esc(r.seats)} seats. ${esc(r.features.join(", "))}.</li>`).join("")}
+              ${DATA.rooms.map(r => {
+                const sTxt = r.seats === "—" ? "" : `, ${r.seats.includes("in piedi") ? r.seats.replace("in piedi", "posti in piedi") : `${r.seats} posti`}`;
+                return `<li>${esc(r.name)}: piano ${r.level}${esc(sTxt)}. ${esc(r.features.join(", "))}.</li>`;
+              }).join("")}
             </ul>
           </figure>
           <div class="col-9-12">
             <div class="venue-room-list" id="venue-room-list">
               ${DATA.rooms.map(r => {
                 const sub = r.nickname !== "—" ? ` — ${r.nickname}` : "";
-                const seatsTxt = r.seats !== "—" ? `, ${r.seats} seats` : "";
+                const seatsTxt = r.seats !== "—" ? `, ${r.seats.includes("in piedi") ? r.seats.replace("in piedi", "posti in piedi") : `${r.seats} posti`}` : "";
                 return `<button type="button" class="venue-room-btn t-small" data-room="${esc(r.id)}" aria-pressed="${state.selectedRoom === r.id ? "true" : "false"}">
                   <span>${esc(r.name)}${esc(sub)}${esc(seatsTxt)}</span>
-                  <span class="t-micro tnum">L${r.level}</span>
+                  <span class="t-micro tnum">P${r.level}</span>
                 </button>`;
               }).join("")}
             </div>
@@ -6003,11 +6008,11 @@ const APP = (() => {
 
         <div class="grid venue-info-cols">
           <div class="col-1-5">
-            <h2 class="t-lead">Getting there</h2>
+            <h2 class="t-lead">Come arrivare</h2>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.venueGettingThere)}</p>
           </div>
           <div class="col-7-12">
-            <h2 class="t-lead">Access</h2>
+            <h2 class="t-lead">Accessibilità</h2>
             <ul class="access-list t-body">
               ${DATA.copy.venueAccess.map(item => `<li>${esc(item)}</li>`).join("")}
             </ul>
@@ -6027,13 +6032,16 @@ const APP = (() => {
         const fill = isSel ? rp.fill : DATA.tokens.sodium;
         const textCol = isSel ? rp.text : DATA.tokens.ink;
         const rm = roomById(rp.id);
-        const aria = `${rm.name}, level ${rm.level}, ${rm.seats} seats`;
+        const seatsAria = rm.seats === "—" ? "" : `, ${rm.seats.includes("in piedi") ? rm.seats.replace("in piedi", "posti in piedi") : `${rm.seats} posti`}`;
+        const aria = `${rm.name}, piano ${rm.level}${seatsAria}`;
         const chipMarkup = rp.chip
-          ? `<rect x="${rp.x + rp.w - 3.2}" y="${rp.y + 0.5}" width="2.7" height="1.6" fill="${DATA.tokens.paper}" stroke="${DATA.tokens.ink}" stroke-width="0.2"/><text x="${rp.x + rp.w - 1.85}" y="${rp.y + 1.6}" text-anchor="middle" font-size="0.9" font-weight="600" fill="${DATA.tokens.ink}">${rp.chip}</text>`
+          ? `<rect x="${rp.x + rp.w - 2.85}" y="${rp.y + 0.5}" width="2.3" height="1.45" fill="${DATA.tokens.paper}" stroke="${DATA.tokens.ink}" stroke-width="0.2"/><text x="${rp.x + rp.w - 1.7}" y="${rp.y + 1.5}" text-anchor="middle" font-size="0.78" font-weight="600" fill="${DATA.tokens.ink}">${rp.chip}</text>`
           : "";
+        const labelX = rp.chip ? rp.x + 0.85 : rp.x + 1;
+        const labelY = rp.chip ? rp.y + rp.h - 0.9 : rp.y + 1.9;
         return `<g class="venue-room-shape" data-room="${esc(rp.id)}" tabindex="0" role="button" aria-label="${esc(aria)}">
           <rect x="${rp.x}" y="${rp.y}" width="${rp.w}" height="${rp.h}" fill="${fill}" stroke="${DATA.tokens.ink}" stroke-width="0.35"/>
-          <text x="${rp.x + 1}" y="${rp.y + 1.9}" font-size="0.9" font-weight="600" fill="${textCol}">${esc(rp.label)}</text>
+          <text x="${labelX}" y="${labelY}" font-size="0.9" font-weight="600" fill="${textCol}">${esc(rp.label)}</text>
           ${chipMarkup}
         </g>`;
       }).join("");
@@ -6074,7 +6082,7 @@ const APP = (() => {
       const rm = roomById(activeId);
       detailsEl.innerHTML = `
         <h2 class="t-lead">${esc(rm.name)}${rm.nickname !== "—" ? ` — ${esc(rm.nickname)}` : ""}</h2>
-        <p class="t-micro tnum" style="margin-top:8px;">Level ${rm.level} · Seats: ${esc(rm.seats)}</p>
+        <p class="t-micro tnum" style="margin-top:8px;">Piano ${rm.level} · Posti: ${esc(rm.seats)}</p>
         <ul class="access-list t-small" style="margin-top:12px;">
           ${rm.features.map(f => `<li>${esc(f)}</li>`).join("")}
         </ul>
@@ -6093,16 +6101,16 @@ const APP = (() => {
 
   // Route 7: Passes + FAQ (#/tickets)
   function renderTickets(main) {
-    document.title = "Passes" + DATA.copy.siteTitleSuffix;
+    document.title = "Pass" + DATA.copy.siteTitleSuffix;
     const totalLeft = DATA.tickets.reduce((a, t) => a + t.left, 0);
 
     main.innerHTML = `
-      <section class="sub-sec" data-surface="sodium" data-pager="Passes">
+      <section class="sub-sec" data-surface="sodium" data-pager="Pass">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Passes)</p>
+          <p class="col-1-3 t-micro">(Pass)</p>
           <div class="col-5-12">
-            <h1 class="t-h1" tabindex="-1">Passes</h1>
-            <p class="t-lead tnum" style="margin-top:16px;">${totalLeft} passes left of ${DATA.meta.capacity}.</p>
+            <h1 class="t-h1" tabindex="-1">Pass</h1>
+            <p class="t-lead tnum" style="margin-top:16px;">${totalLeft} pass rimasti su ${DATA.meta.capacity}.</p>
           </div>
           <div class="col-full" id="tickets-capacity-wrap"></div>
           <div class="col-full tier-list" id="tickets-tier-list">
@@ -6114,15 +6122,15 @@ const APP = (() => {
               return `<div class="grid tier-row" style="padding-inline:0;" data-tier="${esc(t.id)}">
                 <div class="tier-name-col">
                   <h2 class="t-lead">${esc(t.name)}</h2>
-                  <p class="t-micro tnum" style="margin-top:4px;">${t.left} left</p>
+                  <p class="t-micro tnum" style="margin-top:4px;">${t.left} rimasti</p>
                   ${t.id === "day" ? `
                     <div class="day-select-wrap">
-                      <label class="t-micro" for="day-pass-select">Day</label>
+                      <label class="t-micro" for="day-pass-select">Giorno</label>
                       <select class="select-input t-small" id="day-pass-select">
-                        <option value="">Choose a day</option>
+                        <option value="">Scegli un giorno</option>
                         ${DATA.days.map(d => `<option value="${esc(d.id)}"${state.ticketDay === d.id ? " selected" : ""}>${esc(d.label)}</option>`).join("")}
                       </select>
-                      <span class="error-chip t-micro" id="day-pass-error" ${state.ticketError ? "" : "hidden"}>Choose a day for your day pass</span>
+                      <span class="error-chip t-micro" id="day-pass-error" ${state.ticketError ? "" : "hidden"}>Scegli un giorno per il pass giornaliero</span>
                     </div>
                   ` : ""}
                 </div>
@@ -6130,12 +6138,12 @@ const APP = (() => {
                 <div class="tier-price-col t-lead tnum">€${t.price}</div>
                 <div class="tier-step-col">
                   <div class="stepper">
-                    <button type="button" class="btn-stepper" data-step="-1" data-tid="${esc(t.id)}" aria-label="Decrease ${esc(t.name)} quantity" ${atMin ? 'aria-disabled="true"' : ""}>
+                    <button type="button" class="btn-stepper" data-step="-1" data-tid="${esc(t.id)}" aria-label="Riduci quantità ${esc(t.name)}" ${atMin ? 'aria-disabled="true"' : ""}>
                       ${atMin ? svgStrike() : ""}
                       ${svgPixelIcon("minus", 14)}
                     </button>
-                    <output class="stepper-val t-lead tnum" aria-label="${esc(t.name)} quantity">${qty}</output>
-                    <button type="button" class="btn-stepper" data-step="1" data-tid="${esc(t.id)}" aria-label="Increase ${esc(t.name)} quantity" ${atMax ? 'aria-disabled="true"' : ""}>
+                    <output class="stepper-val t-lead tnum" aria-label="Quantità ${esc(t.name)}">${qty}</output>
+                    <button type="button" class="btn-stepper" data-step="1" data-tid="${esc(t.id)}" aria-label="Aumenta quantità ${esc(t.name)}" ${atMax ? 'aria-disabled="true"' : ""}>
                       ${atMax ? svgStrike() : ""}
                       ${svgPixelIcon("plus", 14)}
                     </button>
@@ -6146,12 +6154,12 @@ const APP = (() => {
           </div>
           <div class="col-full passes-total-row">
             <div>
-              <p class="t-micro">(Total)</p>
+              <p class="t-micro">(Totale)</p>
               <p class="t-h2 tnum" id="tickets-total" aria-live="polite">€0</p>
             </div>
             <button type="button" class="btn-primary t-small" id="reserve-btn" aria-disabled="true">
               ${svgStrike()}
-              <span>Reserve (demo)</span>
+              <span>Prenota (demo)</span>
             </button>
           </div>
         </div>
@@ -6159,7 +6167,7 @@ const APP = (() => {
         <div class="grid faq-sec" id="faq">
           <p class="col-1-3 t-micro">(FAQ)</p>
           <div class="col-5-12">
-            <h2 class="t-h2">Questions</h2>
+            <h2 class="t-h2">Domande frequenti</h2>
             <div class="faq-list">
               ${DATA.faq.map(item => `
                 <details class="faq-item">
@@ -6176,10 +6184,10 @@ const APP = (() => {
         </div>
 
         <dialog class="raster-dialog" id="reserve-dialog" aria-labelledby="dlg-title">
-          <h2 class="t-h2" id="dlg-title">This is a design study.</h2>
+          <h2 class="t-h2" id="dlg-title">Questo è uno studio di design.</h2>
           <p class="t-body" id="dlg-body" style="margin-top:16px;"></p>
           <div style="margin-top:24px;">
-            <button type="button" class="btn-text t-small u-anim" id="dlg-close">(Close)</button>
+            <button type="button" class="btn-text t-small u-anim" id="dlg-close">(Chiudi)</button>
           </div>
         </dialog>
       </section>
@@ -6279,7 +6287,7 @@ const APP = (() => {
           parts.push(s);
         }
       });
-      dlgBody.textContent = `RASTER/27 does not exist, so no pass was reserved and no payment was taken. Your selection: ${parts.join(", ")}.`;
+      dlgBody.textContent = `RASTER/27 non esiste davvero, quindi nessun pass è stato prenotato e non è stato effettuato alcun pagamento. La tua selezione: ${parts.join(", ")}.`;
       if (typeof dialog.showModal === "function") dialog.showModal();
       else dialog.setAttribute("open", "");
       dlgClose.focus();
@@ -6299,11 +6307,11 @@ const APP = (() => {
 
   // Route 8: Badge maker (#/badge)
   function renderBadge(main) {
-    document.title = "Badge maker" + DATA.copy.siteTitleSuffix;
+    document.title = "Generatore badge" + DATA.copy.siteTitleSuffix;
     main.innerHTML = `
-      <section class="sub-sec" data-surface="ink" data-pager="Badge maker">
+      <section class="sub-sec" data-surface="ink" data-pager="Badge">
         <div class="grid">
-          <p class="col-1-3 t-micro">(Badge maker)</p>
+          <p class="col-1-3 t-micro">(Generatore badge)</p>
           <div class="col-5-12">
             <h1 class="t-h1" tabindex="-1">${esc(DATA.copy.badgeTitle)}</h1>
             <p class="t-body" style="margin-top:16px;">${esc(DATA.copy.badgeLead)}</p>
@@ -6311,34 +6319,34 @@ const APP = (() => {
         </div>
         <div class="grid badge-layout">
           <div class="col-1-6">
-            <canvas class="badge-editor-canvas" id="badge-canvas" tabindex="0" role="img" aria-label="Badge drawing grid, 16 by 16. Use arrow keys to move, Space to paint."></canvas>
-            <p class="t-micro badge-status" id="badge-status" aria-live="polite">Row 1, column 1, paper.</p>
-            <div class="palette-group" role="radiogroup" aria-label="Badge colour palette" id="badge-palette">
+            <canvas class="badge-editor-canvas" id="badge-canvas" tabindex="0" role="img" aria-label="Griglia da disegno per il badge, 16 per 16. Usa le frecce per muoverti e Spazio per colorare."></canvas>
+            <p class="t-micro badge-status" id="badge-status" aria-live="polite">Riga 1, colonna 1, carta.</p>
+            <div class="palette-group" role="radiogroup" aria-label="Palette colori del badge" id="badge-palette">
               ${BADGE_PALETTE.map((c, idx) => `
                 <button type="button" class="palette-swatch" role="radio" aria-checked="${idx === 3 ? "true" : "false"}" aria-label="${idx + 1}: ${esc(c.name)}" data-col="${esc(c.id)}" style="background-color:${c.hex};"></button>
               `).join("")}
             </div>
             <div class="badge-tools" id="badge-tools">
-              <button type="button" class="chip-toggle t-small" data-tool="pen" aria-pressed="true">(Pen)</button>
-              <button type="button" class="chip-toggle t-small" data-tool="erase" aria-pressed="false">(Erase)</button>
-              <button type="button" class="chip-toggle t-small" data-tool="fill" aria-pressed="false">(Fill)</button>
-              <button type="button" class="chip-toggle t-small" data-tool="mirror" aria-pressed="false">(Mirror)</button>
-              <button type="button" class="chip-toggle t-small" id="badge-random">(Random)</button>
-              <button type="button" class="chip-toggle t-small" id="badge-clear">(Clear)</button>
-              <button type="button" class="chip-toggle t-small" id="badge-undo">(Undo)</button>
+              <button type="button" class="chip-toggle t-small" data-tool="pen" aria-pressed="true">(Penna)</button>
+              <button type="button" class="chip-toggle t-small" data-tool="erase" aria-pressed="false">(Gomma)</button>
+              <button type="button" class="chip-toggle t-small" data-tool="fill" aria-pressed="false">(Riempi)</button>
+              <button type="button" class="chip-toggle t-small" data-tool="mirror" aria-pressed="false">(Specchio)</button>
+              <button type="button" class="chip-toggle t-small" id="badge-random">(Casuale)</button>
+              <button type="button" class="chip-toggle t-small" id="badge-clear">(Svuota)</button>
+              <button type="button" class="chip-toggle t-small" id="badge-undo">(Annulla)</button>
             </div>
           </div>
           <div class="col-8-12">
             <figure>
-              <svg class="badge-preview-svg" id="badge-preview" viewBox="0 0 320 480" shape-rendering="crispEdges" role="img" aria-label="Badge for ${esc(state.badge.name)}"></svg>
-              <figcaption class="t-micro" style="margin-top:8px;">(Preview: 320 × 480 printable SVG badge.)</figcaption>
+              <svg class="badge-preview-svg" id="badge-preview" viewBox="0 0 320 480" shape-rendering="crispEdges" role="img" aria-label="Badge per ${esc(state.badge.name)}"></svg>
+              <figcaption class="t-micro" style="margin-top:8px;">(Anteprima: badge SVG stampabile 320 × 480.)</figcaption>
             </figure>
             <div class="field-group badge-name-field">
-              <label class="t-micro" for="badge-name-input">Name on badge</label>
+              <label class="t-micro" for="badge-name-input">Nome sul badge</label>
               <input class="text-input" type="text" id="badge-name-input" maxlength="18" value="${esc(state.badge.name)}">
             </div>
             <div class="badge-dl-wrap">
-              <button type="button" class="btn-primary t-small" id="badge-dl-btn"><span>(Download SVG)</span></button>
+              <button type="button" class="btn-primary t-small" id="badge-dl-btn"><span>(Scarica SVG)</span></button>
             </div>
           </div>
         </div>
@@ -6407,7 +6415,7 @@ const APP = (() => {
     function updateStatus() {
       const palId = grid[keyR * 16 + keyC];
       const palObj = BADGE_PALETTE[Number(palId)] || BADGE_PALETTE[1];
-      statusEl.textContent = `Row ${keyR + 1}, column ${keyC + 1}, ${palObj.name}.`;
+      statusEl.textContent = `Riga ${keyR + 1}, colonna ${keyC + 1}, ${palObj.name}.`;
     }
 
     function drawPreview() {
@@ -6441,8 +6449,8 @@ const APP = (() => {
         }
       }
 
-      const badgeName = state.badge.name || "Your name";
-      previewSvg.setAttribute("aria-label", `Badge for ${badgeName}`);
+      const badgeName = state.badge.name || "Il tuo nome";
+      previewSvg.setAttribute("aria-label", `Badge per ${badgeName}`);
       previewSvg.innerHTML = `
         <rect x="0" y="0" width="320" height="480" fill="${DATA.tokens.sodium}"/>
         <rect x="0" y="0" width="320" height="48" fill="${DATA.tokens.ink}"/>
@@ -6691,16 +6699,16 @@ const APP = (() => {
 
   // Route 9: 404
   function renderNotFound(main) {
-    document.title = "Not found" + DATA.copy.siteTitleSuffix;
+    document.title = "Pagina non trovata" + DATA.copy.siteTitleSuffix;
     const ch = window.innerWidth >= 768 ? 16 : 8;
     main.innerHTML = `
-      <section class="sub-sec" data-surface="sodium" data-pager="Not found">
+      <section class="sub-sec" data-surface="sodium" data-pager="Non trovata">
         <div class="grid">
           <div class="col-full">
             ${svgBitmapText("404", ch, DATA.tokens.ink, { className: "notfound-bitmap", ariaHidden: true, bold: true })}
-            <h1 class="t-h1" tabindex="-1">Nothing at this address.</h1>
+            <h1 class="t-h1" tabindex="-1">Qui non c'è nulla.</h1>
             <div style="margin-top:32px;">
-              <a class="btn-text t-lead u-anim" href="#/">(Back to the front page)</a>
+              <a class="btn-text t-lead u-anim" href="#/">(Torna alla pagina iniziale)</a>
             </div>
           </div>
         </div>
